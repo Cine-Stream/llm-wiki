@@ -66,3 +66,10 @@
 - Links internos e `sources[].resource` que apontavam para elas foram religados às páginas DB correspondentes (DB-005/007/008/010/011/012, KB-GLOSSARIO); `knowledge/index.md` atualizado (seção Assuntos removida, com nota explicativa); teste atualizado para 27 páginas e id `DB-008-CACHE-PERFORMANCE`.
 - Mantidos: LAB-001…006, inventário, transversal, guia de ingestão e auditorias.
 - Validação: `npm run lint` → Lint OK (exit 0); `npm test` → 6/6 (exit 0); consulta CLI funcional.
+
+## Higiene e ajustes pós-reestruturação (3 commits)
+
+- `64af99b`: `knowledge/raw/` podado de 283 para **38 arquivos** — exatamente os referenciados em `sources[]` (removidos 245: `target/`, `.idea/`, `.git` embutido, `.env` real duplicado, Java não citado). Os 38 restantes foram versionados (o `raw/` era untracked; clone limpo agora resolve todas as fontes locais). `.gitignore` ganhou `target/` e `.obsidian/`; teste de contagem virou mínimo (`>= 27`).
+- `8ed7102`: referências textuais às 7 páginas removidas substituídas pelas páginas DB equivalentes (incl. mapa de chunks do guia); banners de substituído em `00_INVENTARIO_GERAL`, `RELATORIO_DE_AUDITORIA_DOCUMENTAL` e `TRANSVERSAL`; ordem DB-009…DB-014 corrigida no índice.
+- Commit de busca: sinônimos PT→EN em `src/search.ts` (ex.: `bloqueio otimista` → `locking/optimistic`). Consultas-teste (locking, S3, sharding, cache/TTL) passaram a rankear a página de domínio em 1º; novo teste trava esse comportamento.
+- Validação: `npm run lint` → Lint OK; `npm test` → 7/7.

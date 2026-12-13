@@ -57,6 +57,13 @@ test("query returns source-backed pages and works without an API key", async () 
   assert.ok(answer.sources.some((source) => source.resource.includes("relatorio-cinestream.pdf")));
 });
 
+test("PT synonym expansion ranks the domain page first for optimistic locking", async () => {
+  delete process.env.LLM_API_KEY;
+  const { searchWiki } = await import("../search.js");
+  const results = await searchWiki("Como funciona o bloqueio otimista?", 3);
+  assert.equal(results[0]?.page.id, "DB-012-CONCORRENCIA-CONSISTENCIA-LOCKING");
+});
+
 test("lint validates the current bundle without file mutations", async () => {
   const issues = await lintWiki();
   const errors = issues.filter((issue) => issue.severity !== "warning");

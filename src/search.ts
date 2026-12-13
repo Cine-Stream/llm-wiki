@@ -6,12 +6,42 @@ export type SearchResult = {
   excerpts: string[];
 };
 
+// Sinônimos PT→EN dos termos técnicos (normalizados, sem acento): muitas tags/títulos
+// misturam os dois idiomas; expandir a consulta melhora o ranking sem mudar o índice.
+const SYNONYMS: Record<string, string[]> = {
+  bloqueio: ["locking", "lock"],
+  otimista: ["optimistic"],
+  pessimista: ["pessimistic"],
+  armazenamento: ["storage"],
+  objeto: ["object"],
+  objetos: ["object", "storage"],
+  nuvem: ["cloud"],
+  desempenho: ["performance"],
+  latencia: ["latency"],
+  indice: ["index"],
+  indices: ["index", "indexes"],
+  transacao: ["transaction"],
+  transacoes: ["transaction", "transactions"],
+  replicacao: ["replication"],
+  particionamento: ["partitioning", "sharding"],
+  distribuido: ["distributed"],
+  distribuidos: ["distributed"],
+  relacional: ["relational"],
+  seguranca: ["security"],
+  concorrencia: ["concurrency"],
+};
+
 function terms(question: string): string[] {
-  return [...new Set(question.toLowerCase()
+  const base = question.toLowerCase()
     .normalize("NFD")
     .replace(/[\u0300-\u036f]/g, "")
     .split(/[^a-z0-9]+/)
-    .filter((term) => term.length >= 2))];
+    .filter((term) => term.length >= 2);
+  const expanded = [...base];
+  for (const term of base) {
+    for (const synonym of SYNONYMS[term] ?? []) expanded.push(synonym);
+  }
+  return [...new Set(expanded)];
 }
 
 export async function searchWiki(question: string, limit = 4): Promise<SearchResult[]> {
