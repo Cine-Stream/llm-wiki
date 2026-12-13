@@ -87,11 +87,33 @@ export async function lintWiki(): Promise<Issue[]> {
   }
 
   for (const [id, count] of inbound) {
+    // Órfã é erro (não warning): página sem inbound some da navegação/busca estruturada.
     if (count === 0 && id !== "index") {
-      issues.push({ file: `conceitos/${id}.md`, message: "Página órfã: nenhuma página conceitual aponta para ela.", severity: "warning" });
+      issues.push({ file: `conceitos/${id}.md`, message: "Página órfã: nenhuma página conceitual aponta para ela." });
     }
   }
 
+  // IDs de frontmatter e títulos devem ser únicos (chaves estáveis de citação/recuperação).
+  const frontmatterIds = new Map<string, string[]>();
+  const titles = new Map<string, string[]>();
+  for (const entry of conceptFiles) {
+    const markdownDup = await fs.readFile(path.join(conceptsDir, entry.name), "utf8");
+    const parsedDup = parseFrontmatter(markdownDup);
+    const fid = typeof parsedDup.frontmatter.id === "string" ? parsedDup.frontmatter.id : undefined;
+    if (fid) frontmatterIds.set(fid, [...(frontmatterIds.get(fid) ?? []), entry.name]);
+    const titleDup = typeof parsedDup.frontmatter.title === "string" ? parsedDup.frontmatter.title.trim().toLowerCase() : undefined;
+    if (titleDup) titles.set(titleDup, [...(titles.get(titleDup) ?? []), entry.name]);
+  }
+  for (const [fid, files] of frontmatterIds) {
+    if (files.length > 1) {
+      issues.push({ file: "conceitos/", message: `id de frontmatter duplicado "${fid}": ${files.join(", ")}` });
+    }
+  }
+  for (const [titleDup, files] of titles) {
+    if (files.length > 1) {
+      issues.push({ file: "conceitos/", message: `titulo duplicado "${titleDup}": ${files.join(", ")}` });
+    }
+  }
   const indexPath = path.join(root, "index.md");
   let indexMarkdown = "";
   try {
