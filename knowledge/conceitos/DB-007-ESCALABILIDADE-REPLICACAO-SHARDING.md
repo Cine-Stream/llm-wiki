@@ -38,6 +38,9 @@ sources:
   - id: db007-cache
     resource: conceitos/DB-008-CACHE-PERFORMANCE.md
     title: Degrau de cache dentro da progressão
+  - id: db007-ocr
+    resource: raw/MATERIAIS-LABORATORIOS/slides/ocr-slides.txt
+    title: Transcrição OCR dos 15 slides do seminário (tesseract.js, 2026-12-13)
 ---
 
 # Escalabilidade de Dados: Vertical, Horizontal, Replicação e Sharding
@@ -119,10 +122,33 @@ Escalar banco é subir uma escada medida — índice, pool, cache, réplica, fil
 2. Salting resolve hot shard — qual é o custo na leitura?
 3. Por que fila "escala" sem tocar o banco?
 
+## Transcrição dos slides do seminário (OCR)
+
+Em 2026-12-13 as imagens embutidas do PDF (`Architecting_Scalable_Databases_PDF.pdf`, 15 slides) foram extraídas via pdfjs-dist e submetidas a OCR (tesseract.js, eng+por); a transcrição bruta está em `raw/MATERIAIS-LABORATORIOS/slides/ocr-slides.txt`.[^db007-ocr] Qualidade média: títulos e texto corrido legíveis; diagramas e tabelas miúdas são aproximados. O mapa abaixo foi conferido contra essa transcrição — detalhes novos em relação à revisão visual anterior estão marcados:
+
+| Slide | Título (OCR) | Conteúdo confirmado |
+|---|---|---|
+| 1 | A Engenharia da Escalabilidade | Título: "Arquitetando Sistemas de Banco de Dados de Alta Performance: Do Monolito ao Distribuído" |
+| 2 | (progressão) | ★Escala = Custo × Reversibilidade × Ganho; "escalar é um processo incremental guiado por métricas, não por antecipação"; sharding = último recurso/irreversível |
+| 3 | Scale-Up × Scale-Out | Teto físico/Lei de Amdahl e ponto único de falha × arquitetura *shared-nothing* e latência de rede |
+| 4 | Eficiência computacional | Sequential Scan O(n) × B-Tree O(log n); hash O(1) p/ igualdade (sem range); *write amplification* |
+| 5 | Pooling | PgBouncer/HikariCP; benefício = eliminar overhead de handshake TCP e parsing de credenciais |
+| 6 | Cache | Aside × write-through × write-behind; "alta taxa de mutação anula o ganho"; invalidação (TTL/evento/híbrida) = problema mais difícil |
+| 7 | Arquitetura de replicação (escrita única) | Primário/secundários; síncrona RPO=0 c/ latência vs. assíncrona lag 10–100 ms e quebra de read-your-writes; escrita serializada num ponto |
+| 8 | Arquitetura orientada a eventos | Kafka/SQS, workers assíncronos (analytics/ranking); desacoplamento do caminho crítico |
+| 9 | Particionamento × Sharding | Divisão lógica (partition pruning, mesmo disco) × física (nós distintos, multiplica throughput de escrita, adiciona roteamento) |
+| 10 | Estratégias de shard | Range (intervalos, gargalo monotônico) × Hash (uniforme, sem range) × Directory (mapa em serviço à parte) × Consistent Hashing (anel, migração granular) |
+| 11 | Hot shard (chave quente) | "Viral Success Problem"; mitigações: salting, shard splitting e cache |
+| 12 | Persistência poliglota | OLTP PostgreSQL/MySQL (ACID) · Redis sub-ms · Elasticsearch/BM25 ★ · ClickHouse colunar |
+| 13 | A Escolha de Sofia (CAP) | CP exige replicação síncrona e rejeita escrita; AP aceita dado levemente desatualizado — "não existe almoço grátis" |
+| 14 | ACID × BASE | Garantias rígidas (monolito) × disponibilidade escalável (distribuído); troca deliberada de garantias por sobrevivência a falhas de rede |
+| 15 | Ordem técnica recomendada | ★1 Índices & Query Tuning → 2 Cache-aside → 3 Read Replicas → 4 Filas assíncronas → 5 Sharding; "a arquitetura correta não é apenas código — é o trampolim para o futuro" |
+
 # Lacunas
 
-Balanceamento (algoritmos), failover/quórum, rebalanceamento e filas (garantias de entrega): conhecimento complementar. Conteúdo dos slides via revisão visual registrada nas fontes `.md`.
+Balanceamento (algoritmos), failover/quórum, rebalanceamento e filas (garantias de entrega): conhecimento complementar. Transcrição OCR dos slides incorporada acima (qualidade média em diagramas — conferir o bruto em `ocr-slides.txt` antes de citar frases literais).
 
 [^db007-escalabilidade]: Fonte substantiva: progressão, réplicas, sharding, CAP.
 [^db007-lab003]: Síntese do seminário com a ressalva estudado×implementado.
 [^db007-cache]: Cache como degrau implementável em nó único.
+[^db007-ocr]: Transcrição OCR (pdfjs-dist + tesseract.js) das imagens embutidas do PDF dos slides; texto bruto preservado em `raw/MATERIAIS-LABORATORIOS/slides/ocr-slides.txt`.

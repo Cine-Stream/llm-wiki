@@ -80,5 +80,5 @@
 - Frontmatter padronizado (`a6b7c1d`): `domain/level/source_type` nas 10 páginas LAB/legadas que não tinham.
 - LABs enxutos (`fa6bdfd`): a fundamentação teórica duplicada (§3) virou link para a página de domínio correspondente; evidências/divergências específicas permanecem.
 - Exercícios (`<este commit>`): seção "Exercícios e perguntas de revisão" (3/Página) nas 13 páginas DB-001…DB-014.
-- Não executado: OCR dos slides do LAB-003 — nenhum OCR disponível no ambiente (`tesseract`/`ocrmypdf` ausentes). Conteúdo segue via LAB-003/DB-007.
+- OCR dos slides executado em rodada seguinte (pdfjs-dist + tesseract.js em pasta temporária): imagens embutidas extraídas (15/15), transcrição bruta em `raw/MATERIAIS-LABORATORIOS/slides/ocr-slides.txt` e mapa slide a slide incorporado à seção "Transcrição dos slides do seminário (OCR)" de DB-007; LAB-003 atualizado. Qualidade média em diagramas.
 - Validação: lint OK; testes 7/7. Push para `origin/main` executado ao final desta rodada.

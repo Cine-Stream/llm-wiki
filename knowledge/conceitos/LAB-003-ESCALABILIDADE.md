@@ -113,7 +113,7 @@ Não aplicável. Reproduzir o *estudo* significa ler a apresentação e o Bloco 
 
 ## 12. Problemas e Limitações
 
-- O PDF dos slides é somente imagens (36 objetos de imagem, 0 de texto): o conteúdo só é recuperável por revisão visual, não por extração — limitação já registrada na wiki e no log.
+- O PDF dos slides é somente imagens (0 de texto): o conteúdo foi recuperado por revisão visual e, em 2026-12-13, por OCR (pdfjs-dist + tesseract.js) das imagens embutidas — transcrição em `raw/MATERIAIS-LABORATORIOS/slides/ocr-slides.txt`, incorporada a DB-007; qualidade média em diagramas/tabelas miúdas.
 - A fronteira entre "estudado" e "implementado" é fácil de perder: por isso esta página e o conceito [Escalabilidade](./DB-007-ESCALABILIDADE-REPLICACAO-SHARDING.md) marcam o lab como *studied-only*.
 
 ## 13. Aprendizados
@@ -131,7 +131,7 @@ Relatório (Bloco 03) e apresentação `Architecting_Scalable_Databases_PDF.pdf`
 
 # Lacunas
 
-Conteúdo dos slides acessível apenas por revisão visual (sem camada de texto); nenhuma técnica comprovada em execução no CineStream; nenhum benchmark de escala.
+Slides em imagem apenas (OCR de qualidade média disponível em `ocr-slides.txt`; diagramas não transcritos); nenhuma técnica comprovada em execução no CineStream; nenhum benchmark de escala.
 
 [^relatorio-cinestream]: Bloco 03 do relatório geral (09/09/2026).
-[^lab03-slides]: Apresentação de 15 slides em imagem; conteúdo atribuído via revisão visual registrada no conceito de escalabilidade.
+[^lab03-slides]: Apresentação de 15 slides em imagem; conteúdo via revisão visual e OCR (2026-12-13) incorporados em DB-007.

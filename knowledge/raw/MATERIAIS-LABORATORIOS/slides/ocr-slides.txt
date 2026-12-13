@@ -1,0 +1,269 @@
+# Transcricao OCR dos slides - Architecting Scalable Databases
+
+Metodo: extracao das imagens embutidas do PDF (15 slides, 1376x768) via pdfjs-dist + OCR tesseract.js (eng+por), 2026-12-13.
+Qualidade: media - titulos e texto corrido legiveis; diagramas, tabelas miudas e numeros sao aproximados.
+Nao substitui revisao visual; afirmacoes desta wiki devem ser conferidas contra DB-007/LAB-003.
+
+
+===== page-01 =====
+A Engenharia da Escalabilidade
+Arquitetando Sistemas de Banco de Dados de Alta
+Performance: Do Monolito ao Distribuido.
+| em
+
+
+===== page-02 =====
+SALDO z | A es gS SRS A
+T â€”â€”
+Primeiro Recurso: Ras EO i [fie
+altamente reversÃ­veis (Indices, Pooling). J ST 7 =
+seo HEH Co 2am WA | GA,
+Tad (A |â€” Parad E dt 7
+HES 7
+= ) \ 2 A
+tr : = ~ 4 wy â€”
+Gargalos EspecÃ­ficos: Alivio de â€” VÃƒ,
+leitura e processos secundÃ¡rios =
+(Cache, RÃ©plicas). + sn / Ã€ +
+- = â€” Si SEL
+= = ous | [Escala = Custo x Reversibilidade x Ganho ||| 5
+S a al 7 FA Ã‰
+Sad E E
+Tr Ultimo Recurso: Sistemas | |
+distribuÃ­dos e irreversÃ­veis (Sharding). 1
+O BE
+EEE sem DO
+o
+scalar Ã© um processo incremental guiado â€” Ã‰
+i [x] Escalar Ã© i | guiado â€” Ã‰
+E por mÃ©tricas, nÃ£o por antecipaÃ§Ã£o.
+
+
+===== page-03 =====
+Scale-Up / Vertical Scale-Out / Horizontal
+et TETO FÃSICO
+SA
+SA Ne
+er | SN | =
+ar == â€” â€œWhey
+NSE CES Age >, RM CND
+NRE dr ANE Load y NN
+|Soyigagr BS i a
+BRAN 095 3 a gr
+MID NU>
+Ganhos RÃ¡pidos ResiliÃªncia Ilimitada
+Aumento de recursos (CPU, RAM, IOPS) Shared Nothing Architecture â€” nÃ³s
+na mesma instÃ¢ncia. totalmente independentes que nÃ£o
+compartilham memÃ³ria ou disco.
+Trade-off: Esbarra no teto de hardware = E
+(Lei de Amdahl) e cria um Ponto Ãšnico de Trade-off: Exige arquitetura complexa de
+Falha (Single point of failure). distribuiÃ§Ã£o e lidar com latÃªncia de rede.
+
+
+===== page-04 =====
+1
+COMPARATIVO DE EFICIENCIA COMPUTACIONAL
+p=
+0 Problema .
+Sequential Scan: O(n)
+ce. iL A â€”
+[1 esa 5) Fi) Eis) MA ly fy le a I ps ND ES) om [EE GE I I (se) Ju OR Fd AD 1) BR ft Ml hi Fd ir
+0 banco de dados engine escaneia cada bloco individual em uma linha, resultando em alta latÃ©ncia. =
+TF â€” =
+A SoluÃ§Ã£o B-Tree Index: O(log n) oh E
+â€” 3
+i
+Ã©
+Ã“ E
+Estrutura de Ã¡rvore balanceada permite bifurcaÃ§Ãµes lÃ³gicas rÃ¡pidas para alcanÃ§ar o nÃ³ de dados TES
+Estrutura balanceada padrÃ£o. : ; : :
+= Sl = Aa paÃ§o Cuidado: Write Amplification
+0(1) para igualdade exata (sem suporte a range). A Todo Ã­ndice precisa ser atualizado em
+Para busca full-text e JSON. inserts/updates. Excesso degrada a escrita.
+
+
+===== page-05 =====
+OTIMIZAÃ‡ÃƒO DE CONEXOES COM POOLING
+Cliente
+SE
+LEY Banco de Dados
+SEZ dr
+Ae DS BN AÃ‡ A Pooling Pipe
+eSNG =
+KK WV: = Connection Pooler i
+SD ANNs (PgBouncer, HikariCP)
+XR 22 X
+=
+BENEFÃCIO PRINCIPAL
+Elimina o overhead de TCP handshake e parsing de credenciais.
+O SGBD foca na query, nÃ£o na autenticaÃ§Ã£o da rede.
+Recurso: PgBouncer, HikariCP
+
+
+===== page-06 =====
+cacherasitde Consulta cache
+
+(Lazy loading) primeiro, banco Fraca Leitura pesada
+em miss
+
+Write-through E ores (esp SEG Dados crÃ­ticos
+simultÃ¢nea window)
+
+Gite fi Escrita Risco de perda de | Alta taxa de
+
+O Limite TÃ©cnico: Alta taxa de mutaÃ§Ã£o anula o ganho do cache.
+
+Invalidagdo (TTL, evento ou hÃ­brida) continua sendo o problema mais
+
+dificil.
+
+
+===== page-07 =====
+Ee I I it I EE E". |
+ARQUITETURA DE REPLICACAO DE DADOS (ESCRITA UNICA)
+NÃ³ PrimÃ¡rio NÃ³s SecundÃ¡rios
+Cm ~7 |
+â€” qe LEITURA
+==> wa /Bintos 1
+ESCRITA
+CO [= + => LEITURA
+J
+RP0=0. Maior latÃªncia (espera o RTT da | Lag de 10-100ms. Risco de quebra do
+rÃ©plica). read-your-writes e consistÃ©ncia eventual.
+Replicar dados resolve gargalo de leitura. A escrita continua serializada em um Ãºnico ponto.
+I 1 â€”_â€” RL |
+
+
+===== page-08 =====
+| ARQUITETURA ORIENTADA A EVENTOS (DESACOPLAMENTOQ)
+| Publica
+= =|
+O API Evento O,
+[ >| (Processo ==> = =p
+O E CrÃ­tico) S| yy SO)
+Cliente Ã­ Fila
+R d Kafka / SQS:
+vile (KafkaÂ£905) Workers Processamento
+Assincronos Pesado
+| (Analytics/Ranking)
+| E
+| Banco
+| Transacional
+| Desacoplamento do Caminho CrÃ­tico. Escale o processamento secundÃ¡rio
+de forma orientada a eventos, protegendo o banco transacional.
+|
+
+
+===== page-09 =====
+DESAMBIGUACAO VISUAL: PARTICIONAMENTO vs. SHARDING
+TABLE PARTITIONING (DIVISAO LOGICA) SHARDING (DIVISÃƒO FISICA)
+
+ope SEER Bar coeso aaa coaeos
+
+Sassi RNY SHEET RNR {RENEE
+
+=]
+PARTITION PRUNING: O otimizador ignora dados Dataset dividido em nÃ³s distintos na rede.
+desnecessÃ¡rios. Reduz I/0 massivamente Multiplica o throughput de escrita, mas
+
+dentro do mesmo disco/maquina. adiciona complexidade de roteamento.
+
+
+===== page-10 =====
+ry
+Range Sharding Hash Sharding
+Divide por intervalos (ID). [Distribui ao uniforme] (hash % N).
+Bom para range scans, mas gera Impossibilita consultas
+|gargalos em chaves monotÃ©nicas.| contiguas e range queries.
+Directory-based 3 Consistent Hashing
+[Mapa explicito| mantido em _Mapeia shards em um anel.
+serviÃ§o a parte. Adiciona ponto | [Migracdo granular|na adiÃ§Ã£o de
+de consulta adicional. novos nÃ³s.
+
+
+===== page-11 =====
+PROBLEMA: HOT SHARD (CHAVE QUENTE) i
+Viral Success Problem: |
+MitigaÃ§Ã£o 1: Salting. TrÃ¡fego desproporcional em @C |
+oF Sufixo aleatÃ³rio na chave uma fraÃ§Ã£o de chaves. ==
+para espalhar escritas. =) I
+CX SS ( ET ) SHARD 3
+SEA =>)
+=>, === {Q J =) P N ti MitigaÃ§Ã£o 3: Cache.
+~~ < + Absorve a leitura excessiva
+TS = Z 2 R SS do shard viral.
+SHARD 1
+Z HOT SHARD â€œXX
+MitigaÃ§Ã£o 2: Shard Splitting. (SHARD 2)
+X Quebra o nÃ³ quente em pal zd
+fraÃ§Ãµes menores.
+nativas.
+Gomi Notabook
+
+
+===== page-12 =====
+A Arquitetura Poliglota de PersistÃ©ncia
+TransaÃ§Ãµes OLTP SGBDR (PostgreSQL/MySQL)
+Foco: ACID, Integridade.
+SessÃµes / Cache Chave-valor (Redis)
+Foco: LatÃ©ncia sub-ms.
+indice Invertido (Elasticsearch)
+Foco: RelevÃ¢ncia (BM25).
+Analytics (OLAP) Bancos Colunares (ClickHouse)
+Foco: AgregaÃ§Ãµes de bilhÃµes de linhas.
+
+
+===== page-13 =====
+A Escolha de Sofia:
+FS â€” Quando a rede falha, ndo
+: EXige replicaÃ§Ã£o HEIST existe almoÃ§o grÃ¡tis.
+
+sÃ­ncrona. Se nÃ£o ConsistÃªncia Escolha es 8
+
+pode garantir (C)
+
+sincronia, rejeita a A
+
+escrita. SE of.
+
+: re FE AP: Usa replicaÃ§Ã£o
+i Parco Â® assincrona/sharding.
+
+Aceita servir dados
+levemente
+desatualizados para
+manter o sistema
+online.
+
+
+===== page-14 =====
+Trade-off Fundamental: ACID vs BASE
+BASE
+RIGID GUARANTEES â€”â€”â€”â€”â€”â€”â€”â€”> - SCALABILITY & AVAILABILITY â€”> | |
+TT TY IE
+ACID â€”_â€”T{ O
+Atomicidade, ConsistÃªncia Basically Available,
+= foie leclemeren = -_ us =) Soft See a
+urabilidade. Garantias onsisten
+inquebraveis (Monolito). A troca deliberada: Abrimos mÃ£o de (DistribuÃ­do).
+| garantias matemÃ¡ticas absolutas em |
+favor de escalabilidade ilimitada e
+I sobrevivÃ©ncia a falhas de rede "|
+
+
+===== page-15 =====
+Ordem TÃ©cnica Recomendada de AplicaÃ§Ã£o
+1 â€”
+Ir A arquitetura correta AT C
+| nÃ£o Ã© apenas cÃ³digo. Ã‰ | Mm â€”
+o trampolim para o 5. Shardin
+futuro do sistema. Nal g
+Ieee EL, | EEE
+C 4. Filas Assincronas
+(ReorganizaÃ§Ã£o de processos pesados).
+â€” 3 Read Replicas
+iii C (DistribuiÃ§Ã£o primario-secundario).
+â€” Lig Cache
+(Cache-aside por padrÃ£o para alÃ­vio de leitura).
+|] 1. indices & Query Tunning
+(Maior ganho, menor custo).
