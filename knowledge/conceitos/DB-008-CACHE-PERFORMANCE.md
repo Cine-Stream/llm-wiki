@@ -31,10 +31,10 @@ language: pt-BR
 status: documented
 sources:
   - id: db008-cache
-    resource: conceitos/cache-aside.md
+    resource: conceitos/DB-008-CACHE-PERFORMANCE.md
     title: Fluxo hit/miss, invalidação total e TTL
   - id: db008-escalabilidade
-    resource: conceitos/escalabilidade.md
+    resource: conceitos/DB-007-ESCALABILIDADE-REPLICACAO-SHARDING.md
     title: Aside × Through × Behind e invalidação por TTL/eventos
   - id: db008-lab004
     resource: conceitos/LAB-004-CACHING.md

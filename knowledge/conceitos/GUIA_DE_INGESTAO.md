@@ -69,7 +69,7 @@ Não há pipeline de embeddings configurado nesta wiki (busca textual local + LL
 
 - [00_INVENTARIO_GERAL](./00_INVENTARIO_GERAL.md)
 - [RELATORIO_DE_AUDITORIA_DOCUMENTAL](./RELATORIO_DE_AUDITORIA_DOCUMENTAL.md)
-- [GLOSSARIO_TECNICO](./GLOSSARIO_TECNICO.md)
+- [GLOSSARIO_TECNICO](./KB-GLOSSARIO-CONSOLIDADO.md)
 
 [^relatorio-cinestream]: Fonte narrativa primária (6 blocos).
 [^inventario-local]: Contratos da API usados como exemplo de fonte verificável.

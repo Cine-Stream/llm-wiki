@@ -29,7 +29,7 @@ language: pt-BR
 status: documented
 sources:
   - id: db014-escalabilidade
-    resource: conceitos/escalabilidade.md
+    resource: conceitos/DB-007-ESCALABILIDADE-REPLICACAO-SHARDING.md
     title: Persistência poliglota como saída lateral da escala
   - id: db014-transversal
     resource: conceitos/TRANSVERSAL-ARQUITETURA-CINESTREAM.md

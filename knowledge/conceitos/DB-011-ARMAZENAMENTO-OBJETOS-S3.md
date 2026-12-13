@@ -31,7 +31,7 @@ language: pt-BR
 status: documented
 sources:
   - id: db011-objetos
-    resource: conceitos/object-storage-s3.md
+    resource: conceitos/DB-011-ARMAZENAMENTO-OBJETOS-S3.md
     title: Separação mídia×transacional, credenciais e headers
   - id: db011-lab005
     resource: conceitos/LAB-005-OBJECT-STORAGE.md

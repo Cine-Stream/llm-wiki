@@ -32,7 +32,7 @@ language: pt-BR
 status: documented
 sources:
   - id: db010-seguranca
-    resource: conceitos/seguranca-rls.md
+    resource: conceitos/DB-010-SEGURANCA-RLS-RBAC.md
     title: RLS, USING/WITH CHECK, papéis e negação tácita
   - id: db010-lab001
     resource: conceitos/LAB-001-PROVISIONAMENTO-SEGURANCA-RLS.md

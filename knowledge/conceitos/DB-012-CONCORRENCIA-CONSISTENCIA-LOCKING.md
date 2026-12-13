@@ -29,13 +29,13 @@ language: pt-BR
 status: documented
 sources:
   - id: db012-concorrencia
-    resource: conceitos/concorrencia-optimistic-locking.md
+    resource: conceitos/DB-012-CONCORRENCIA-CONSISTENCIA-LOCKING.md
     title: "Versionamento (@Version), verificação na escrita e 409 com releitura"
   - id: db012-lab006
     resource: conceitos/LAB-006-CONCORRENCIA.md
     title: Lost update definido e bloqueio pessimista como contraste
   - id: db012-glossario
-    resource: conceitos/GLOSSARIO_TECNICO.md
+    resource: conceitos/KB-GLOSSARIO-CONSOLIDADO.md
     title: Lost update nomeado no glossário anterior
 ---
 

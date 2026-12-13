@@ -69,7 +69,7 @@ Impedir que duas atualizações simultâneas sobre o mesmo registro se sobrescre
 
 ## 2. Contextualização
 
-Numa API CRUD compartilhada, dois clientes podem ler a mesma fatura, alterar campos diferentes e salvar em sequência: sem controle de versão, o segundo `save` apaga a alteração do primeiro sem erro. O LAB-006 coloca o controle de versão **numa entidade só** (`Fatura`, onde o conflito tem consequência financeira) e mantém outra (`Obra`) deliberadamente sem — para o teste poder *provar* os dois comportamentos lado a lado. Conceito relacionado: [Concorrência e locking otimista](./concorrencia-optimistic-locking.md).
+Numa API CRUD compartilhada, dois clientes podem ler a mesma fatura, alterar campos diferentes e salvar em sequência: sem controle de versão, o segundo `save` apaga a alteração do primeiro sem erro. O LAB-006 coloca o controle de versão **numa entidade só** (`Fatura`, onde o conflito tem consequência financeira) e mantém outra (`Obra`) deliberadamente sem — para o teste poder *provar* os dois comportamentos lado a lado. Conceito relacionado: [Concorrência e locking otimista](./DB-012-CONCORRENCIA-CONSISTENCIA-LOCKING.md).
 
 ## 3. Fundamentação Teórica
 
@@ -176,7 +176,7 @@ O `@Version` transforma um erro silencioso (dado perdido) em um erro tratável (
 
 - **LAB-004** resolve a *leitura* sob carga (cache); este lab resolve a *escrita* sob concorrência. São os dois lados de consistência fora do caminho feliz.
 - Caso irmão de consistência entre sistemas: o avatar do LAB-005 grava no bucket e no banco fora de uma única transação — o mesmo tipo de problema, sem `@Version` que o resolva.[^lab06-avatar]
-- Conceito: [Concorrência e locking otimista](./concorrencia-optimistic-locking.md).
+- Conceito: [Concorrência e locking otimista](./DB-012-CONCORRENCIA-CONSISTENCIA-LOCKING.md).
 
 ## 15. Referências e Fontes
 

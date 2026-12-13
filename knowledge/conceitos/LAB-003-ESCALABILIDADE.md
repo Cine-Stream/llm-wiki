@@ -55,7 +55,7 @@ Compreender como bancos de dados continuam operando quando dados e/ou requisiç�
 
 ## 2. Contextualização
 
-Nos labs anteriores o CineStream cabia em um único PostgreSQL (LAB-001) ou em documentos (LAB-002). O LAB-003 desloca a pergunta para "o que quebra primeiro quando isso deixa de caber?" e percorre a progressão incremental de otimizações antes de sair da máquina única: índices, *pooling* de conexões, cache, réplicas de leitura — e só então particionamento (*sharding*) e persistência poliglota.[^lab03-slides] A página de conceito [Escalabilidade](./escalabilidade.md) registra o conteúdo slide a slide a partir de revisão visual.
+Nos labs anteriores o CineStream cabia em um único PostgreSQL (LAB-001) ou em documentos (LAB-002). O LAB-003 desloca a pergunta para "o que quebra primeiro quando isso deixa de caber?" e percorre a progressão incremental de otimizações antes de sair da máquina única: índices, *pooling* de conexões, cache, réplicas de leitura — e só então particionamento (*sharding*) e persistência poliglota.[^lab03-slides] A página de conceito [Escalabilidade](./DB-007-ESCALABILIDADE-REPLICACAO-SHARDING.md) registra o conteúdo slide a slide a partir de revisão visual.
 
 ## 3. Fundamentação Teórica
 
@@ -118,7 +118,7 @@ Não aplicável. Reproduzir o *estudo* significa ler a apresentação e o Bloco 
 ## 12. Problemas e Limitações
 
 - O PDF dos slides é somente imagens (36 objetos de imagem, 0 de texto): o conteúdo só é recuperável por revisão visual, não por extração — limitação já registrada na wiki e no log.
-- A fronteira entre "estudado" e "implementado" é fácil de perder: por isso esta página e o conceito [Escalabilidade](./escalabilidade.md) marcam o lab como *studied-only*.
+- A fronteira entre "estudado" e "implementado" é fácil de perder: por isso esta página e o conceito [Escalabilidade](./DB-007-ESCALABILIDADE-REPLICACAO-SHARDING.md) marcam o lab como *studied-only*.
 
 ## 13. Aprendizados
 
@@ -131,7 +131,7 @@ Escala é uma progressão de *trade-offs*, não uma troca de produto: primeiro �
 
 ## 15. Referências e Fontes
 
-Relatório (Bloco 03) e apresentação `Architecting_Scalable_Databases_PDF.pdf`. Conceito relacionado: [Escalabilidade](./escalabilidade.md).
+Relatório (Bloco 03) e apresentação `Architecting_Scalable_Databases_PDF.pdf`. Conceito relacionado: [Escalabilidade](./DB-007-ESCALABILIDADE-REPLICACAO-SHARDING.md).
 
 # Lacunas
 

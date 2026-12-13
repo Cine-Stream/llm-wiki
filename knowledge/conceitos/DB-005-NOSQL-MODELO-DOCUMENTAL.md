@@ -29,7 +29,7 @@ language: pt-BR
 status: documented
 sources:
   - id: db005-modelagem
-    resource: conceitos/modelagem-mongodb.md
+    resource: conceitos/DB-005-NOSQL-MODELO-DOCUMENTAL.md
     title: Modelo documental, embedding/referencing e validação
   - id: db005-lab002
     resource: conceitos/LAB-002-MODELAGEM-MONGODB.md

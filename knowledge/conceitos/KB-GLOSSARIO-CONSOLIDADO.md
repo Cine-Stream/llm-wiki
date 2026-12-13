@@ -24,7 +24,7 @@ sources:
     resource: conceitos/KB-INVENTARIO-MD.md
     title: Termos e imprecisões extraídos das fontes
   - id: kbgloss-glossario-antigo
-    resource: conceitos/GLOSSARIO_TECNICO.md
+    resource: conceitos/KB-GLOSSARIO-CONSOLIDADO.md
     title: Glossário anterior ancorado no projeto (substituído nas definições)
 ---
 

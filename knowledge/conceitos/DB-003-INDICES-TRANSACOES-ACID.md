@@ -33,13 +33,13 @@ language: pt-BR
 status: documented
 sources:
   - id: db003-escalabilidade
-    resource: conceitos/escalabilidade.md
+    resource: conceitos/DB-007-ESCALABILIDADE-REPLICACAO-SHARDING.md
     title: Índices B-tree, write amplification e progressão de escala
   - id: db003-lab003
     resource: conceitos/LAB-003-ESCALABILIDADE.md
     title: Seminário de escalabilidade (índices como primeiro degrau)
   - id: db003-concorrencia
-    resource: conceitos/concorrencia-optimistic-locking.md
+    resource: conceitos/DB-012-CONCORRENCIA-CONSISTENCIA-LOCKING.md
     title: Versionamento sob concorrência (ponte para DB-012)
 ---
 

@@ -187,7 +187,7 @@ A decisão embedding × referencing é uma decisão de **padrão de acesso**: o 
 
 - Mesmo domínio do LAB-001, sem RLS: a fronteira de segurança deixa de ser a policy para ser a própria aplicação/cliente com acesso ao MongoDB.
 - Os enums que aqui nascem como denormalização (`status_cobranca`, qualidade, classificação) reaparecem como tabelas/enums Java no LAB-004/006 (API Spring).
-- Conceito relacionado: [Modelagem MongoDB](./modelagem-mongodb.md).
+- Conceito relacionado: [Modelagem MongoDB](./DB-005-NOSQL-MODELO-DOCUMENTAL.md).
 
 ## 15. Referências e Fontes
 

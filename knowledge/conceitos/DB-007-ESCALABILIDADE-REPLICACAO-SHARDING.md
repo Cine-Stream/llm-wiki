@@ -30,13 +30,13 @@ language: pt-BR
 status: documented
 sources:
   - id: db007-escalabilidade
-    resource: conceitos/escalabilidade.md
+    resource: conceitos/DB-007-ESCALABILIDADE-REPLICACAO-SHARDING.md
     title: Progressão incremental, sharding, réplicas e CAP
   - id: db007-lab003
     resource: conceitos/LAB-003-ESCALABILIDADE.md
     title: Síntese do seminário de escalabilidade
   - id: db007-cache
-    resource: conceitos/cache-aside.md
+    resource: conceitos/DB-008-CACHE-PERFORMANCE.md
     title: Degrau de cache dentro da progressão
 ---
 

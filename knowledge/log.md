@@ -59,3 +59,10 @@
 - Parte 5: DB-014 persistência poliglota/decisão, `KB-GLOSSARIO-CONSOLIDADO`, `FINAL_KNOWLEDGE_AUDIT`; `src/test/wiki.test.ts` atualizado para 34 páginas.
 - Cada página de domínio separa **[Extraído] / [Complementar] / [Interpretação]**; imprecisões das fontes (ex.: cache "ACID/CAP", Mongo "sem esquema/sem joins", CAP simplificado) corrigidas com registro, nunca atribuídas às fontes.
 - Validação final: `npm run lint` → Lint OK (exit 0); `npm test` → 6/6 (exit 0). Páginas LAB/conceitos anteriores preservadas como histórico; definições canônicas vivem nas páginas de domínio.
+
+## Limpeza: remoção dos conceitos/glossário redundantes
+
+- Removidas 7 páginas substituídas pelas páginas de domínio: `seguranca-rls.md`, `modelagem-mongodb.md`, `escalabilidade.md`, `cache-aside.md`, `object-storage-s3.md`, `concorrencia-optimistic-locking.md`, `GLOSSARIO_TECNICO.md` (conteúdo recuperável no Git, commits `02dc296`/`522156c`).
+- Links internos e `sources[].resource` que apontavam para elas foram religados às páginas DB correspondentes (DB-005/007/008/010/011/012, KB-GLOSSARIO); `knowledge/index.md` atualizado (seção Assuntos removida, com nota explicativa); teste atualizado para 27 páginas e id `DB-008-CACHE-PERFORMANCE`.
+- Mantidos: LAB-001…006, inventário, transversal, guia de ingestão e auditorias.
+- Validação: `npm run lint` → Lint OK (exit 0); `npm test` → 6/6 (exit 0); consulta CLI funcional.

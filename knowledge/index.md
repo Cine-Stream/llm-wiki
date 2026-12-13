@@ -2,14 +2,7 @@
 
 Esta Wiki reúne o conhecimento derivado dos laboratórios de Banco de Dados II do projeto CineStream. Os arquivos originais são preservados na pasta `raw/`; o conteúdo desta base é Markdown legível independentemente da interface web. As páginas foram complementadas com evidências dos repositórios dos laboratórios e da apresentação de escalabilidade; fontes externas estão vinculadas a commits ou recursos identificáveis.
 
-## Assuntos
-
-- [Segurança RLS](conceitos/seguranca-rls.md) — matriz de policies PostgreSQL/Supabase e tabelas protegidas.
-- [Modelagem MongoDB](conceitos/modelagem-mongodb.md) — decisões de embedding/referencing e validação `$jsonSchema`.
-- [Escalabilidade](conceitos/escalabilidade.md) — conteúdo do seminário e trade-offs de escala distribuída.
-- [Cache-Aside](conceitos/cache-aside.md) — mecanismo, invalidação e configurações encontrados na API Spring Boot.
-- [Object Storage S3](conceitos/object-storage-s3.md) — rotas, avatar, configuração compatível com S3 e limites.
-- [Concorrência e locking otimista](conceitos/concorrencia-optimistic-locking.md) — `@Version` em Fatura e resposta HTTP 409.
+> Nota: as páginas conceituais originais (6 conceitos + glossário antigo) foram removidas por redundância — seu conteúdo vive nas páginas de domínio DB-001…DB-014 e nos documentos LAB-001…006 abaixo.
 
 ## Documentação técnica dos laboratórios
 
@@ -21,7 +14,6 @@ Esta Wiki reúne o conhecimento derivado dos laboratórios de Banco de Dados II 
 - [LAB-005 — Object Storage](conceitos/LAB-005-OBJECT-STORAGE.md) — rotas S3 genéricas, avatar, evidências e Postman.
 - [LAB-006 — Concorrência e Baixa Latência](conceitos/LAB-006-CONCORRENCIA.md) — `@Version` em Fatura × lost update em Obra.
 - [Transversal — Arquitetura do CineStream](conceitos/TRANSVERSAL-ARQUITETURA-CINESTREAM.md) — como banco, MongoDB, cache, S3 e locking se conectam.
-- [Glossário Técnico](conceitos/GLOSSARIO_TECNICO.md) — termos usados nos laboratórios.
 - [Guia de Ingestão (RAG/LLM)](conceitos/GUIA_DE_INGESTAO.md) — metadados, mapa de chunks e regras de confiança.
 - [Relatório de Auditoria Documental](conceitos/RELATORIO_DE_AUDITORIA_DOCUMENTAL.md) — cobertura, problemas e pendências.
 

@@ -73,7 +73,7 @@ Provisionar o PostgreSQL do CineStream em nuvem (Supabase) e restringir, **no pr
 
 ## 2. Contextualização
 
-O projeto nasceu em Banco de Dados I como DDL PostgreSQL (16 tabelas, testado em Neon). O LAB-001 reutiliza exatamente esse schema — `criacao_tabelas.sql` é semanticamente idêntico a `banco_inicio/sql/schema.sql` (diferença apenas de newline final) — e adiciona a camada de segurança do Supabase: ativação de RLS, policies por grupo de tabelas, grants por papel e promoção de usuários a admin.[^lab01-schema] A página de conceito [Segurança RLS](./seguranca-rls.md) resume a matriz de acesso; este documento detalha a implementação.
+O projeto nasceu em Banco de Dados I como DDL PostgreSQL (16 tabelas, testado em Neon). O LAB-001 reutiliza exatamente esse schema — `criacao_tabelas.sql` é semanticamente idêntico a `banco_inicio/sql/schema.sql` (diferença apenas de newline final) — e adiciona a camada de segurança do Supabase: ativação de RLS, policies por grupo de tabelas, grants por papel e promoção de usuários a admin.[^lab01-schema] A página de conceito [Segurança RLS](./DB-010-SEGURANCA-RLS-RBAC.md) resume a matriz de acesso; este documento detalha a implementação.
 
 ## 3. Fundamentação Teórica
 
@@ -202,7 +202,7 @@ RLS permite implementar autorização de dados no próprio banco, com grants e p
 
 ## 15. Referências e Fontes
 
-Relatório (Bloco 01) e scripts do repositório `CineStreamBD-II` listados no frontmatter. Conceito relacionado: [Segurança RLS](./seguranca-rls.md).
+Relatório (Bloco 01) e scripts do repositório `CineStreamBD-II` listados no frontmatter. Conceito relacionado: [Segurança RLS](./DB-010-SEGURANCA-RLS-RBAC.md).
 
 # Lacunas
 

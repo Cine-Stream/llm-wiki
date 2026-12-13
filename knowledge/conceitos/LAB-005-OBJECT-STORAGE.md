@@ -76,7 +76,7 @@ Tirar arquivos binários (mídia do catálogo e avatares) do banco relacional e 
 
 ## 2. Contextualização
 
-O banco guarda linhas pequenas e relacionais; bytes de imagem/vídeo são grandes, não relacionais e não se beneficiam de SQL. O desenho separa os dois mundos: o PostgreSQL guarda metadado (ex.: `perfil.avatar_url`, VARCHAR(255)) e o bucket guarda os bytes, referenciados por uma chave (*object key*). Conceito relacionado: [Object Storage S3](./object-storage-s3.md).
+O banco guarda linhas pequenas e relacionais; bytes de imagem/vídeo são grandes, não relacionais e não se beneficiam de SQL. O desenho separa os dois mundos: o PostgreSQL guarda metadado (ex.: `perfil.avatar_url`, VARCHAR(255)) e o bucket guarda os bytes, referenciados por uma chave (*object key*). Conceito relacionado: [Object Storage S3](./DB-011-ARMAZENAMENTO-OBJETOS-S3.md).
 
 ## 3. Fundamentação Teórica
 

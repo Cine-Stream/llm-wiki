@@ -71,7 +71,7 @@ Reduzir a latência das leituras mais repetidas da API — as listagens de obras
 
 ## 2. Contextualização
 
-O LAB-003 apresentou o cache como um dos primeiros degraus da escala (antes de réplicas/sharding). O LAB-004 é onde a teoria vira código: a API passa a servir `GET /obras` e `GET /assinantes` a partir do cache no *hit* e a buscar no banco no *miss*, invalidando tudo nas escritas do mesmo recurso. Conceito relacionado: [Cache-Aside](./cache-aside.md).
+O LAB-003 apresentou o cache como um dos primeiros degraus da escala (antes de réplicas/sharding). O LAB-004 é onde a teoria vira código: a API passa a servir `GET /obras` e `GET /assinantes` a partir do cache no *hit* e a buscar no banco no *miss*, invalidando tudo nas escritas do mesmo recurso. Conceito relacionado: [Cache-Aside](./DB-008-CACHE-PERFORMANCE.md).
 
 ## 3. Fundamentação Teórica
 

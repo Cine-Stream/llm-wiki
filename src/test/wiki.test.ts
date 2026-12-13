@@ -23,8 +23,8 @@ tags: [banco, cache]
 
 test("the bundle contains the six concepts plus the lab documentation set", async () => {
   const pages = await readPages();
-  // 17 páginas da etapa de laboratórios + 17 da reestruturação por domínios (KB/DB-001…DB-014).
-  assert.equal(pages.length, 34);
+  // 27 páginas: 17 da etapa de laboratórios − 7 conceitos/glossário redundantes removidos + 17 de domínios.
+  assert.equal(pages.length, 27);
   assert.ok(pages.every((page) => typeof page.frontmatter.type === "string" && page.frontmatter.type.length > 0));
   assert.ok(pages.every((page) =>
     Array.isArray(page.frontmatter.sources) && page.frontmatter.sources.length > 0,
@@ -53,7 +53,7 @@ test("query returns source-backed pages and works without an API key", async () 
   delete process.env.LLM_API_KEY;
   const answer = await queryWiki("Qual foi a resposta de cache");
   assert.equal(answer.provider, "local");
-  assert.ok(answer.pages.some((page) => page.id === "cache-aside"));
+  assert.ok(answer.pages.some((page) => page.id === "DB-008-CACHE-PERFORMANCE"));
   assert.ok(answer.sources.some((source) => source.resource.includes("relatorio-cinestream.pdf")));
 });
 

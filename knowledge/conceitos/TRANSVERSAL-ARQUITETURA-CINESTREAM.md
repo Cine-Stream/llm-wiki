@@ -116,7 +116,7 @@ Resumo: a camada mais sofisticada (RLS) protege o acesso direto ao banco; o cami
 
 ## 7. Relação com as páginas de conceito
 
-Cada lab tem um documento principal (`LAB-00x-*.md`) e uma página de conceito pré-existente, preservada: [RLS](./seguranca-rls.md) · [MongoDB](./modelagem-mongodb.md) · [Escalabilidade](./escalabilidade.md) · [Cache-Aside](./cache-aside.md) · [S3](./object-storage-s3.md) · [Locking](./concorrencia-optimistic-locking.md).
+Cada lab tem um documento principal (`LAB-00x-*.md`) e uma página de conceito pré-existente, preservada: [RLS](./DB-010-SEGURANCA-RLS-RBAC.md) · [MongoDB](./DB-005-NOSQL-MODELO-DOCUMENTAL.md) · [Escalabilidade](./DB-007-ESCALABILIDADE-REPLICACAO-SHARDING.md) · [Cache-Aside](./DB-008-CACHE-PERFORMANCE.md) · [S3](./DB-011-ARMAZENAMENTO-OBJETOS-S3.md) · [Locking](./DB-012-CONCORRENCIA-CONSISTENCIA-LOCKING.md).
 
 # Lacunas
 

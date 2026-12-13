@@ -31,7 +31,7 @@ language: pt-BR
 status: documented
 sources:
   - id: db013-escalabilidade
-    resource: conceitos/escalabilidade.md
+    resource: conceitos/DB-007-ESCALABILIDADE-REPLICACAO-SHARDING.md
     title: CAP durante partições, ACID×BASE e réplicas
   - id: db013-lab003
     resource: conceitos/LAB-003-ESCALABILIDADE.md

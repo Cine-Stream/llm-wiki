@@ -35,7 +35,7 @@ sources:
     resource: conceitos/KB-INVENTARIO-MD.md
     title: Conceitos extraídos dos READMEs relacionais e de políticas
   - id: db002-seguranca
-    resource: conceitos/seguranca-rls.md
+    resource: conceitos/DB-010-SEGURANCA-RLS-RBAC.md
     title: RLS, USING/WITH CHECK e papéis no PostgreSQL
   - id: db002-lab001
     resource: conceitos/LAB-001-PROVISIONAMENTO-SEGURANCA-RLS.md

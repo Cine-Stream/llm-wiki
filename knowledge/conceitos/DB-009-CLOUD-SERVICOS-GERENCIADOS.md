@@ -33,7 +33,7 @@ sources:
     resource: conceitos/LAB-001-PROVISIONAMENTO-SEGURANCA-RLS.md
     title: PostgreSQL provisionado em nuvem (Supabase) e RLS
   - id: db009-seguranca
-    resource: conceitos/seguranca-rls.md
+    resource: conceitos/DB-010-SEGURANCA-RLS-RBAC.md
     title: Provedor como plataforma de backend (Auth+RLS)
   - id: db009-inventario
     resource: conceitos/KB-INVENTARIO-MD.md
