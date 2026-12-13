@@ -1,0 +1,51 @@
+{
+  "$jsonSchema": {
+    "bsonType": "object",
+    "required": ["titulo", "sinopse", "ano_lancamento", "idade_minima_recomendada"],
+    "properties": {
+      "titulo": { "bsonType": "string" },
+      "sinopse": { "bsonType": "string" },
+      "ano_lancamento": { "bsonType": "int" },
+      "idade_minima_recomendada": { "bsonType": "int", "minimum": 0 },
+      "generos": {
+        "bsonType": "array",
+        "description": "Referência estendida ao catálogo 'generos'",
+        "items": {
+          "bsonType": "object",
+          "required": ["id_genero", "nome"],
+          "properties": {
+            "id_genero": { "bsonType": "objectId" },
+            "nome": { "bsonType": "string" }
+          }
+        }
+      },
+      "elenco_equipe": {
+        "bsonType": "array",
+        "description": "Referência estendida ao catálogo 'profissionais'",
+        "items": {
+          "bsonType": "object",
+          "required": ["id_profissional", "nome_artistico", "funcao"],
+          "properties": {
+            "id_profissional": { "bsonType": "objectId" },
+            "nome_artistico": { "bsonType": "string" },
+            "funcao": { "enum": ["ATOR", "DIRETOR"] }
+          }
+        }
+      },
+      "episodios": {
+        "bsonType": "array",
+        "description": "Embutido — grade de episódios da obra",
+        "items": {
+          "bsonType": "object",
+          "required": ["numero_temporada", "numero_capitulo", "titulo", "duracao"],
+          "properties": {
+            "numero_temporada": { "bsonType": "int" },
+            "numero_capitulo": { "bsonType": "int" },
+            "titulo": { "bsonType": "string" },
+            "duracao": { "bsonType": "int", "description": "Duração em minutos" }
+          }
+        }
+      }
+    }
+  }
+}

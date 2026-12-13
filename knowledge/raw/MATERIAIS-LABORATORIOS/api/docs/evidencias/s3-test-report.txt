@@ -1,0 +1,20 @@
+Execucao: .\mvnw.cmd verify (em copia temporaria %TEMP%\cinestream-build por bloqueio de escrita no diretorio target do workspace)
+Data: 2026-12-03T08:00:31-03:00
+Resultado: BUILD SUCCESS
+
+-------------------------------------------------------------------------------
+Test set: com.example.cinestream.armazenamento.ArmazenamentoS3ServiceTest
+-------------------------------------------------------------------------------
+Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 3.299 s
+
+-------------------------------------------------------------------------------
+Test set: com.example.cinestream.armazenamento.ArquivoS3ControllerTest
+-------------------------------------------------------------------------------
+Tests run: 11, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 3.635 s
+
+-------------------------------------------------------------------------------
+Test set: com.example.cinestream.CinestreamApplicationTests
+-------------------------------------------------------------------------------
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 21.77 s
+
+Total: Tests run: 22, Failures: 0, Errors: 0, Skipped: 0

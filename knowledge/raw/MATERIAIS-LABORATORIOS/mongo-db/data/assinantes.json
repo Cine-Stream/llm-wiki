@@ -1,0 +1,33 @@
+{
+  "_id": { "$oid": "507f1f77bcf86cd799439041" },
+  "nome_completo": "João Pereira da Silva",
+  "cpf": "123.456.789-00",
+  "email": "joao.silva@email.com",
+  "telefone": "(83) 99999-0000",
+  "conta_ativa": true,
+  "perfis": [
+    {
+      "numero_sequencial": 1,
+      "nome_exibicao": "João",
+      "avatar_url": "https://cdn.exemplo.com/avatar1.png",
+      "classificacao_maturidade": "ADULTO"
+    }
+  ],
+  "dispositivos": [
+    {
+      "_id": { "$oid": "507f1f77bcf86cd799439042" },
+      "endereco_mac": "AA:BB:CC:11:22:33",
+      "sistema_operacional": "Android 14",
+      "data_cadastro": { "$date": "2024-01-10T00:00:00Z" }
+    }
+  ],
+  "historico_assinatura": [
+    {
+      "id_plano": { "$oid": "507f1f77bcf86cd799439031" },
+      "nome_plano_contratado": "Plano Premium",
+      "data_inicio": { "$date": "2024-01-10T00:00:00Z" },
+      "data_fim": null,
+      "valor_cobrado": { "$numberDecimal": "59.90" }
+    }
+  ]
+}

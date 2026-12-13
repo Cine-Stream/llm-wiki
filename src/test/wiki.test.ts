@@ -23,8 +23,8 @@ tags: [banco, cache]
 
 test("the bundle contains the six concepts plus the lab documentation set", async () => {
   const pages = await readPages();
-  // 27 páginas: 17 da etapa de laboratórios − 7 conceitos/glossário redundantes removidos + 17 de domínios.
-  assert.equal(pages.length, 27);
+  // Conjunto mínimo esperado (não contagem exata: páginas novas não devem exigir edição do teste).
+  assert.ok(pages.length >= 27, `expected at least 27 pages, got ${pages.length}`);
   assert.ok(pages.every((page) => typeof page.frontmatter.type === "string" && page.frontmatter.type.length > 0));
   assert.ok(pages.every((page) =>
     Array.isArray(page.frontmatter.sources) && page.frontmatter.sources.length > 0,

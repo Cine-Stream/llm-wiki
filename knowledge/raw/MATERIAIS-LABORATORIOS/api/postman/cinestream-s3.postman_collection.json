@@ -1,0 +1,81 @@
+{
+  "info": {
+    "name": "CineStream - Arquivos S3",
+    "description": "Requisicoes locais para upload, download, visualizacao e exclusao em /arquivos. Selecione um pequeno arquivo de teste sintetico na requisicao Upload. Variaveis: baseUrl (http://localhost:8080) e arquivoId (capturada no upload).",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Upload - 201",
+      "event": [{
+        "listen": "test",
+        "script": {
+          "type": "text/javascript",
+          "exec": [
+            "pm.test('HTTP 201', function () { pm.response.to.have.status(201); });",
+            "const body = pm.response.json();",
+            "pm.test('resposta possui chave UUID e metadados', function () { pm.expect(body.chave).to.match(/^arquivos\\/[0-9a-f-]{36}$/); pm.expect(body.contentType).to.be.a('string'); pm.expect(body.tamanho).to.be.above(0); });",
+            "pm.collectionVariables.set('arquivoId', body.chave.split('/')[1]);"
+          ]
+        }
+      }],
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": { "mode": "formdata", "formdata": [{ "key": "arquivo", "type": "file", "src": "" }] },
+        "url": "{{baseUrl}}/arquivos"
+      }
+    },
+    {
+      "name": "Download - 200",
+      "event": [{
+        "listen": "test",
+        "script": {
+          "type": "text/javascript",
+          "exec": [
+            "pm.test('HTTP 200', function () { pm.response.to.have.status(200); });",
+            "pm.test('download tem content type e attachment', function () { pm.expect(pm.response.headers.get('Content-Type')).to.be.ok; pm.expect(pm.response.headers.get('Content-Disposition')).to.include('attachment'); });"
+          ]
+        }
+      }],
+      "request": { "method": "GET", "url": "{{baseUrl}}/arquivos/{{arquivoId}}" }
+    },
+    {
+      "name": "Visualizacao - 200",
+      "event": [{
+        "listen": "test",
+        "script": {
+          "type": "text/javascript",
+          "exec": [
+            "pm.test('HTTP 200', function () { pm.response.to.have.status(200); });",
+            "pm.test('visualizacao usa CSP e nosniff', function () { pm.expect(pm.response.headers.get('Content-Security-Policy')).to.include('sandbox'); pm.expect(pm.response.headers.get('X-Content-Type-Options')).to.eql('nosniff'); });"
+          ]
+        }
+      }],
+      "request": { "method": "GET", "url": "{{baseUrl}}/arquivos/{{arquivoId}}/visualizar" }
+    },
+    {
+      "name": "Delete - 204",
+      "event": [{
+        "listen": "test",
+        "script": { "type": "text/javascript", "exec": ["pm.test('HTTP 204', function () { pm.response.to.have.status(204); });"] }
+      }],
+      "request": { "method": "DELETE", "url": "{{baseUrl}}/arquivos/{{arquivoId}}" }
+    },
+    {
+      "name": "Download ausente - 404",
+      "event": [{
+        "listen": "test",
+        "script": {
+          "type": "text/javascript",
+          "exec": ["pm.test('HTTP 404 padronizado', function () { pm.response.to.have.status(404); const body = pm.response.json(); pm.expect(body.status).to.eql(404); pm.expect(body.error).to.eql('Not Found'); });"]
+        }
+      }],
+      "request": { "method": "GET", "url": "{{baseUrl}}/arquivos/00000000-0000-0000-0000-000000000000" }
+    }
+  ],
+  "variable": [
+    { "key": "baseUrl", "value": "http://localhost:8080" },
+    { "key": "arquivoId", "value": "" }
+  ]
+}

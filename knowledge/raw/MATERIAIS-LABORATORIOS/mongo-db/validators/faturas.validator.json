@@ -1,0 +1,23 @@
+{
+  "$jsonSchema": {
+    "bsonType": "object",
+    "required": [
+      "id_assinante",
+      "data_emissao",
+      "data_vencimento",
+      "valor_total",
+      "status_cobranca"
+    ],
+    "properties": {
+      "id_assinante": { "bsonType": "objectId" },
+      "data_emissao": { "bsonType": "date" },
+      "data_vencimento": { "bsonType": "date" },
+      "data_pagamento": { "bsonType": ["date", "null"] },
+      "valor_total": { "bsonType": "decimal" },
+      "status_cobranca": {
+        "enum": ["PENDENTE", "PAGA", "ATRASADA", "ESTORNADA"],
+        "description": "Antiga tabela status_cobranca, denormalizada"
+      }
+    }
+  }
+}

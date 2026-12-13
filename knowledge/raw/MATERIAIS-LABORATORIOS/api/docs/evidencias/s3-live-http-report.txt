@@ -1,0 +1,33 @@
+Validacao end-to-end contra http://localhost:8080/arquivos (bucket S3 configurado no .env)
+Data: 2026-12-03T08:01:44-03:00 a 08:01:55-03:00
+
+=== 1. UPLOAD (POST /arquivos) ===
+HTTP/1.1 201
+Content-Type: application/json
+{"chave":"arquivos/1aa9abef-a284-4ccf-94ae-f41e77d49c76","contentType":"text/plain","tamanho":27}
+
+=== 2. DOWNLOAD (GET /arquivos/1aa9abef-a284-4ccf-94ae-f41e77d49c76) ===
+HTTP/1.1 200
+Content-Disposition: attachment; filename="1aa9abef-a284-4ccf-94ae-f41e77d49c76"
+X-Content-Type-Options: nosniff
+Content-Security-Policy: sandbox; default-src 'none'
+Content-Type: text/plain
+Content-Length: 27
+Body: CineStream S3 validation
+
+=== 3. VISUALIZAR (GET /arquivos/1aa9abef-a284-4ccf-94ae-f41e77d49c76/visualizar) ===
+HTTP/1.1 200
+Content-Disposition: inline; filename="1aa9abef-a284-4ccf-94ae-f41e77d49c76"
+X-Content-Type-Options: nosniff
+Content-Security-Policy: sandbox; default-src 'none'
+Content-Type: text/plain
+Content-Length: 27
+Body: CineStream S3 validation
+
+=== 4. DELETE (DELETE /arquivos/1aa9abef-a284-4ccf-94ae-f41e77d49c76) ===
+HTTP/1.1 204
+
+=== 5. GET APOS DELETE (GET /arquivos/1aa9abef-a284-4ccf-94ae-f41e77d49c76) ===
+HTTP/1.1 404
+Content-Type: application/json
+{"timestamp":"2026-12-03T11:01:55.822445500Z","status":404,"error":"Not Found","message":"Arquivo nao encontrado."}

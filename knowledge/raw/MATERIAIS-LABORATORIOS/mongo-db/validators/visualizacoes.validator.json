@@ -1,0 +1,32 @@
+{
+  "$jsonSchema": {
+    "bsonType": "object",
+    "required": [
+      "data_hora",
+      "porcentagem_assistida",
+      "id_assinante",
+      "numero_sequencial_perfil",
+      "id_obra"
+    ],
+    "properties": {
+      "data_hora": { "bsonType": "date" },
+      "porcentagem_assistida": {
+        "bsonType": "decimal",
+        "minimum": 0,
+        "maximum": 100
+      },
+      "id_dispositivo": {
+        "bsonType": ["objectId", "null"],
+        "description": "Referencia o _id do subdocumento em assinantes.dispositivos"
+      },
+      "id_assinante": { "bsonType": "objectId" },
+      "numero_sequencial_perfil": {
+        "bsonType": "int",
+        "description": "Junto com id_assinante, identifica o perfil em assinantes.perfis"
+      },
+      "id_obra": { "bsonType": "objectId" },
+      "numero_temporada": { "bsonType": ["int", "null"] },
+      "numero_capitulo": { "bsonType": ["int", "null"] }
+    }
+  }
+}

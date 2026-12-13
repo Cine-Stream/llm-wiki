@@ -1,5 +1,7 @@
 node_modules/
 dist/
+target/
+.obsidian/
 .env
 .env.*
 *.log
