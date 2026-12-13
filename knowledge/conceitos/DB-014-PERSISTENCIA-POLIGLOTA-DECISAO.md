@@ -106,6 +106,12 @@ DB-002, DB-005, DB-011 (os modelos) · DB-007 (escala dentro de cada modelo) · 
 
 Persistência poliglota é decisão por padrão de acesso, não por produto; o custo estrutural é a consistência entre cópias — nomeie a fonte da verdade, o mecanismo de propagação e o prazo de convergência de cada uma, ou o sistema decide por você.
 
+## Exercícios e perguntas de revisão
+
+1. Para um catálogo novo, qual modelo é o default defensável e por quê?
+2. Para cada cópia do seu sistema: qual é a fonte da verdade e o prazo de convergência?
+3. Cite um caso em que adicionar um segundo motor é erro.
+
 # Lacunas
 
 A matriz do §3 e o repertório anti-dual-write (§5) são interpretação/complementar: as fontes exemplificam a poliglotismo sem a sintetizar.

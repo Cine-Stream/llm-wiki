@@ -111,6 +111,12 @@ DB-009 (storage como serviço) · DB-010 (bucket privado/URLs assinadas ≙ meno
 
 Object storage endereça bytes opacos por chave num contêiner plano via API S3 (padrão de fato, portável com ressalvas); blocos montam como disco e arquivos compartilham por caminho. No desenho aplicado, o banco guarda o metadado — e a ausência de transação conjunta vira problema de consistência eventual a gerenciar, não a ignorar.
 
+## Exercícios e perguntas de revisão
+
+1. Bloco, arquivo e objeto: qual usar para (a) disco de VM, (b) pasta compartilhada, (c) foto de avatar?
+2. O que uma URL pré-assinada resolve que URL pública não resolve?
+3. O que é dual-write e por que ele não tem rollback?
+
 # Lacunas
 
 Comparação bloco/arquivo/objeto, URLs assinadas, multipart, versionamento/lifecycle/consistência do provedor: conhecimento complementar.

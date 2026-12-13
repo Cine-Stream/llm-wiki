@@ -111,6 +111,12 @@ DB-003 (isolamento/MVCC/deadlock no SGBD) · DB-013 (versão como reconciliaçã
 
 Lost update nasce do intervalo entre ler e escrever; otimista o detecta por versão e paga em retries, pessimista o previne por trava e paga em espera/deadlock — a escolha é uma aposta sobre frequência de conflito, e retry só é seguro com idempotência.
 
+## Exercícios e perguntas de revisão
+
+1. Dois UPDATEs atômicos em sequência ainda causam lost update? Por quê?
+2. Sob contenção alta, qual o custo de cada estratégia (otimista/pessimista)?
+3. Por que retry sem idempotência troca um bug por outro?
+
 # Lacunas
 
 Paralelismo×concorrência, CAS, deadlock/retry/backoff/idempotência e a tabela de decisão são conhecimento complementar; lost update e o mecanismo otimista são extraídos.

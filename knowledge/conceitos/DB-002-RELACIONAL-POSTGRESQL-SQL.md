@@ -121,6 +121,12 @@ DB-001 (modelagem que gera o schema) · DB-003 (índices/transações que fazem 
 
 Relacional = relações + restrições declarativas + SQL declarativo executado por um planner custeado; PostgreSQL adiciona MVCC, tipos ricos e RLS; `EXPLAIN` fecha o ciclo entre o modelo escrito e o plano executado.
 
+## Exercícios e perguntas de revisão
+
+1. Escreva a consulta dos assinantes ativos com suas faturas em atraso (qual join, qual predicado?).
+2. O que EXPLAIN ANALYZE mostra que EXPLAIN não mostra?
+3. View materializada é cache? Compare com DB-008.
+
 # Lacunas
 
 Views/procedures/triggers/planner são conhecimento complementar (ausentes das fontes). O uso de RLS/grants é extraído e desenvolvido em DB-010.

@@ -122,6 +122,12 @@ DB-003 (índices/phantom) · DB-007 (degrau 3) · DB-013 (invalidação distribu
 
 Cache compra latência de leitura com trabalho de invalidação; as quatro estratégias diferem em quem busca, quem escreve e quando a cópia pode estar velha — e o TTL limita, mas nunca elimina, a janela de inconsistência.
 
+## Exercícios e perguntas de revisão
+
+1. Descreva a corrida invalidação×repopulação e como o TTL se comporta nela.
+2. Write-behind perde dados só quando há erro explícito? Justifique.
+3. Chave quente expira sob pico: nomeie o problema e duas mitigações.
+
 # Lacunas
 
 Stampede, cache negativo, expulsão, single-flight e invalidação distribuída: conhecimento complementar (ausentes das fontes, que reconhecem só o clear assíncrono).

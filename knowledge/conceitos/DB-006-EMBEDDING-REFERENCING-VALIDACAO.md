@@ -115,6 +115,12 @@ DB-001 (normalização × desnormalização) · DB-005 (fundamentos documentais)
 
 Modelar documento é desenhar agregados: embutir o que lê/muda junto (respeitando crescimento), referenciar o que é reutilizado ou ilimitado, estender só com plano de invalidação — e validar forma com `$jsonSchema` sabendo que isso não substitui integridade referencial.
 
+## Exercícios e perguntas de revisão
+
+1. Um array embutido só cresce: quais são os três riscos concretos?
+2. Referência estendida converge sozinha? Justifique.
+3. Moderate vs Strict no $jsonSchema: quando cada um é perigoso?
+
 # Lacunas
 
 Crescimento de arrays, propagação de cópias e semântica Moderate/Strict: desenvolvidos como complementar (as fontes citam sem distinguir).

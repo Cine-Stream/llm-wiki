@@ -125,6 +125,12 @@ DB-001 (restrições que a transação preserva) · DB-002 (planner/`EXPLAIN`) �
 
 Índice troca escrita por leitura; transação troca simplicidade por garantias ACID graduadas por nível de isolamento; MVCC+WAL são os mecanismos que pagam a conta no PostgreSQL. Medir com `EXPLAIN ANALYZE` antes de qualquer remédio.
 
+## Exercícios e perguntas de revisão
+
+1. Uma tabela de 10M de linhas: quando um índice novo NÃO ajuda, mesmo com filtro seletivo?
+2. Read committed ainda permite lost update? Por quê?
+3. O que acontece com o VACUUM se uma transação ficar aberta por horas?
+
 # Lacunas
 
 Índices: extraído apenas o enunciado B-tree/write-amplification. Transações/ACID/isolamento/MVCC/WAL/deadlock: conhecimento complementar (zero definição nas fontes).

@@ -142,6 +142,12 @@ Modelar é decidir, em três níveis (conceitual → lógico → físico), entid
 
 Fontes `.md` em KB-INV-001 §§3.1–3.2. Complementar: fundamentos clássicos de modelagem relacional (Codd; Elmasri/Navathe) — não atribuído às fontes do corpus.
 
+## Exercícios e perguntas de revisão
+
+1. Por que histórico de assinatura é entidade própria, e não coluna "plano atual" no assinante?
+2. Qual a diferença entre decidir a cardinalidade (conceitual) e criar a tabela associativa (lógico)?
+3. Quando um CHECK resolve um domínio e quando ele deveria virar tabela?
+
 # Lacunas
 
 As fontes nomeiam normalização, PK/FK e CHECK sem definir; §§4.3–4.4 são conhecimento complementar. O desenho do minimundo (entidades/cards) é extraído; a hierarquia conceitual→lógico→físico é complementar.

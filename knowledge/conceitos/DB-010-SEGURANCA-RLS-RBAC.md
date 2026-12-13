@@ -123,6 +123,12 @@ DB-002 (DCL/grants) · DB-009 (Auth do BaaS emite o JWT) · DB-011 (permissões 
 
 Autenticar prova quem; autorizar decide o quê — por papel (RBAC), com negação por padrão e menor privilégio. No PostgreSQL, grant libera o comando e a policy (USING/WITH CHECK) filtra a linha; as duas camadas são necessárias, e nenhuma protege caminho que as contorne.
 
+## Exercícios e perguntas de revisão
+
+1. Grant sem policy e policy sem grant: o que acontece nos dois casos?
+2. Por que autorizar por e-mail do JWT é frágil e qual o substituto?
+3. RLS protege uma API que conecta como papel único privilegiado?
+
 # Lacunas
 
 Policies permissivas×restritivas, FORCE RLS/bypass, RLS×planner (custo) e o risco do e-mail como identidade: conhecimento complementar. A matriz por papel é extraída.

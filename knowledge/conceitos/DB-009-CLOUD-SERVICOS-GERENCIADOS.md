@@ -102,6 +102,12 @@ DB-010 (autenticação provida pelo BaaS alimenta o JWT das policies) · DB-011 
 
 Nuvem é um espectro de responsabilidade (IaaS→SaaS) sobre regiões/Zonas, cujo ganho econômico é a elasticidade e cujo risco é transferir operação sem transferir as decisões — segurança, escala e custo continuam do cliente.
 
+## Exercícios e perguntas de revisão
+
+1. PostgreSQL gerenciado é IaaS, PaaS ou BaaS? O que sobra para você em cada camada?
+2. Qual a diferença econômica entre escalar e elasticar?
+3. É sua ou do provedor a responsabilidade por um bucket público? Por quê?
+
 # Lacunas
 
 As fontes não definem modelo de serviço, região/Zona, elasticidade, custo ou responsabilidade compartilhada — todo o arcabouço é complementar; extraído é apenas o uso concreto (PostgreSQL gerenciado, BaaS com Auth/RLS, buckets).

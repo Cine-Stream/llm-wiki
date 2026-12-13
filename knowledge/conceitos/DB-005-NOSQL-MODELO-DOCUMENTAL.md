@@ -104,6 +104,12 @@ DB-001 (o que se abandona: FK/normalização) · DB-006 (a decisão central embe
 
 Documental troca garantias declarativas multi-entidade por leitura de agregado em um documento e escala horizontal nativa; a integridade que sai do SGBD volta como validação de schema + disciplina de modelagem.
 
+## Exercícios e perguntas de revisão
+
+1. Por que "schema-flexible" é diferente de "schemaless"?
+2. Cite um padrão de leitura em que o documental perde para o relacional.
+3. O que o $lookup não reproduz de um JOIN relacional?
+
 # Lacunas
 
 Famílias NoSQL não-documentais, agregações, índices documentais e transações multi-documento: conhecimento complementar (ausentes das fontes).

@@ -113,6 +113,12 @@ DB-003 (degraus 1–2) · DB-008 (degrau 3) · DB-013 (CAP, consenso, failover) 
 
 Escalar banco é subir uma escada medida — índice, pool, cache, réplica, fila, shard — não trocar de produto; cada degrau compra folga pagando em consistência, operação ou custo, e o sharding é o degrau que cobra os três.
 
+## Exercícios e perguntas de revisão
+
+1. O gargalo é escrita quente numa única chave: qual degrau da progressão ataca isso?
+2. Salting resolve hot shard — qual é o custo na leitura?
+3. Por que fila "escala" sem tocar o banco?
+
 # Lacunas
 
 Balanceamento (algoritmos), failover/quórum, rebalanceamento e filas (garantias de entrega): conhecimento complementar. Conteúdo dos slides via revisão visual registrada nas fontes `.md`.

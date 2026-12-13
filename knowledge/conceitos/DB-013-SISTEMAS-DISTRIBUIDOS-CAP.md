@@ -109,6 +109,12 @@ DB-003 (ACID local × garantias distribuídas) · DB-007 (réplicas/sharding sã
 
 Distribuído é viver com atraso e partição: CAP diz o que escolher *durante* a partição (formulação correta), PACELC o que escolher fora dela; quorum/consenso são o preço de decidir; consistência eventual é convergência sem prazo — nunca um defeito, sempre um contrato.
 
+## Exercícios e perguntas de revisão
+
+1. Formule o CAP corretamente: o que é premissa e o que é escolha?
+2. O que o PACELC acrescenta fora do período de partição?
+3. Com W+R>N, o que o quorum garante — e o que não garante?
+
 # Lacunas
 
 Quase todo este capítulo é complementar: as fontes enunciam CAP em uma frase e réplicas/consistência eventual no seminário. Relógios vetoriais, CRDTs e entrega exactly-once ficam fora por não terem âncora nas fontes.

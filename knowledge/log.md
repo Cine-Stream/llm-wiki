@@ -73,3 +73,12 @@
 - `8ed7102`: referências textuais às 7 páginas removidas substituídas pelas páginas DB equivalentes (incl. mapa de chunks do guia); banners de substituído em `00_INVENTARIO_GERAL`, `RELATORIO_DE_AUDITORIA_DOCUMENTAL` e `TRANSVERSAL`; ordem DB-009…DB-014 corrigida no índice.
 - Commit de busca: sinônimos PT→EN em `src/search.ts` (ex.: `bloqueio otimista` → `locking/optimistic`). Consultas-teste (locking, S3, sharding, cache/TTL) passaram a rankear a página de domínio em 1º; novo teste trava esse comportamento.
 - Validação: `npm run lint` → Lint OK; `npm test` → 7/7.
+
+## Pendências executadas + push
+
+- Lint endurecido (`682bd05`): página órfã virou erro; `id` de frontmatter e título duplicados são detectados.
+- Frontmatter padronizado (`a6b7c1d`): `domain/level/source_type` nas 10 páginas LAB/legadas que não tinham.
+- LABs enxutos (`fa6bdfd`): a fundamentação teórica duplicada (§3) virou link para a página de domínio correspondente; evidências/divergências específicas permanecem.
+- Exercícios (`<este commit>`): seção "Exercícios e perguntas de revisão" (3/Página) nas 13 páginas DB-001…DB-014.
+- Não executado: OCR dos slides do LAB-003 — nenhum OCR disponível no ambiente (`tesseract`/`ocrmypdf` ausentes). Conteúdo segue via LAB-003/DB-007.
+- Validação: lint OK; testes 7/7. Push para `origin/main` executado ao final desta rodada.
