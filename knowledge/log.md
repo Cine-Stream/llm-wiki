@@ -38,3 +38,13 @@
 - Mantidas intactas as fontes originais em `knowledge/raw/`; documentos de exemplo do MongoDB não foram reproduzidos.
 - Limitação: a apresentação não contém camada textual extraível. Outra divergência documental: alguns READMEs dos repositórios usam o nome “StreamFlix”, enquanto o relatório e a API usam “CineStream”; a nomenclatura não foi normalizada silenciosamente.
 - Esta entrada complementa o histórico de ingestão e aprovação já existente; não remove nem reescreve entradas anteriores.
+
+## Documentação técnica dos laboratórios (auditoria completa)
+
+- Auditados integralmente os repositórios da pasta pai (`api`, `cinestream-db`, `Cinestream-MongoDB`, `CineStreamBD-II`, `MATERIAIS-LABORATORIOS`) e sua cópia em `knowledge/raw/MATERIAIS-LABORATORIOS/` (158/158 arquivos idênticos por SHA-256, excluindo `target/`); nenhum repositório de origem foi alterado e nenhum valor de segredo foi lido ou reproduzido.
+- Criadas 11 páginas em `knowledge/conceitos/`: `00_INVENTARIO_GERAL.md`, `LAB-001-PROVISIONAMENTO-SEGURANCA-RLS.md` a `LAB-006-CONCORRENCIA.md` (seções 1–15, diagramas Mermaid, distinção implementado/documentado/estudado), `TRANSVERSAL-ARQUITETURA-CINESTREAM.md`, `GLOSSARIO_TECNICO.md`, `GUIA_DE_INGESTAO.md` e `RELATORIO_DE_AUDITORIA_DOCUMENTAL.md`.
+- As 6 páginas de conceito preexistentes foram preservadas integralmente e apenas acrescidas de um link para o documento principal do seu laboratório (diff: apenas adições).
+- Divergências relatório × código registradas sem normalização silenciosa: RLS 3×16 tabelas; locking em "planos" × só `Fatura`; Neon fixo × provedor S3-agnóstico; "StreamFlix" × "CineStream"; evidências de 22 × suíte atual de 34 testes.
+- Atualizado `src/test/wiki.test.ts` ("exactly six concepts" → conjunto atual de 17 páginas com fontes e `type`).
+- Validação executada após `npm install`: `npm run lint` → **Lint OK** (exit 0); `npm test` → **6/6 testes passam** (exit 0).
+- Pendências registradas na auditoria: `.env` real presente também na cópia em `raw/` (recomenda-se mover para fora de `raw/`); cópia agregada `knowledge/raw/MATERIAIS-LABORATORIOS/` segue não rastreada no Git; estado das instâncias externas não verificado.

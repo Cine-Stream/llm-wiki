@@ -90,3 +90,8 @@ O repositório descreve permissões mínimas necessárias e deixa a URL pública
 [^api-s3-application-config]: Limites multipart e mapeamento de variáveis de ambiente em `src/main/resources/application.properties`.
 [^api-avatar-controller]: Contrato das rotas de avatar em `PerfilAvatarController.java`.
 [^api-avatar-service]: Validação de conteúdo, armazenamento determinístico e atualização da URL em `PerfilAvatarService.java`.
+
+# Documento principal do laboratório
+
+- [LAB-005-OBJECT-STORAGE.md](./LAB-005-OBJECT-STORAGE.md)
+

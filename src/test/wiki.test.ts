@@ -21,13 +21,18 @@ tags: [banco, cache]
   assert.match(result.body, /Conteudo/);
 });
 
-test("the bundle contains exactly the six CineStream concepts", async () => {
+test("the bundle contains the six concepts plus the lab documentation set", async () => {
   const pages = await readPages();
-  assert.equal(pages.length, 6);
-  assert.ok(pages.every((page) => page.frontmatter.type === "Conceito"));
+  // 6 conceitos originais + inventário + 6 LABs + transversal + glossário + guia + auditoria.
+  assert.equal(pages.length, 17);
+  assert.ok(pages.every((page) => typeof page.frontmatter.type === "string" && page.frontmatter.type.length > 0));
   assert.ok(pages.every((page) =>
     Array.isArray(page.frontmatter.sources) && page.frontmatter.sources.length > 0,
   ));
+  const ids = pages.map((page) => page.id);
+  for (const labId of ["LAB-001-PROVISIONAMENTO-SEGURANCA-RLS", "LAB-006-CONCORRENCIA", "00_INVENTARIO_GERAL"]) {
+    assert.ok(ids.includes(labId), `missing ${labId}`);
+  }
 });
 
 test("the original report is preserved", async () => {

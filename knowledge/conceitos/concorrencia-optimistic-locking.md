@@ -53,3 +53,8 @@ O código consultado confirma o campo `versao` apenas em `Fatura`; o relatório 
 [^relatorio-cinestream]: Fonte principal: relatório dos laboratórios do CineStream.
 [^api-fatura-version]: Anotação JPA `@Version` e campo `versao` em `Fatura.java`.
 [^api-optimistic-error]: Mapeamento de `OptimisticLockingFailureException` para HTTP 409 em `ApiExceptionHandler.java`.
+
+# Documento principal do laboratório
+
+- [LAB-006-CONCORRENCIA.md](./LAB-006-CONCORRENCIA.md)
+

@@ -66,3 +66,8 @@ O relatório não informa o motor, as chaves ou o ambiente das medições. O có
 [^api-obra-cache]: Anotações `@Cacheable` e `@CacheEvict` em `ObraService.java`.
 [^api-assinante-cache]: Anotações `@Cacheable` e `@CacheEvict` em `AssinanteService.java`.
 [^api-cache-config]: Padrão `simple`, opção Redis e TTL em `src/main/resources/application.properties`.
+
+# Documento principal do laboratório
+
+- [LAB-004-CACHING.md](./LAB-004-CACHING.md)
+

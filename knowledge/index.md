@@ -11,6 +11,20 @@ Esta Wiki reúne o conhecimento derivado dos laboratórios de Banco de Dados II 
 - [Object Storage S3](conceitos/object-storage-s3.md) — rotas, avatar, configuração compatível com S3 e limites.
 - [Concorrência e locking otimista](conceitos/concorrencia-optimistic-locking.md) — `@Version` em Fatura e resposta HTTP 409.
 
+## Documentação técnica dos laboratórios
+
+- [00 Inventário Geral](conceitos/00_INVENTARIO_GERAL.md) — fontes, matriz de rastreabilidade, duplicações e divergências.
+- [LAB-001 — Provisionamento, Segurança em Nuvem e RLS](conceitos/LAB-001-PROVISIONAMENTO-SEGURANCA-RLS.md) — 35 policies, grants e identidade por JWT no Supabase.
+- [LAB-002 — Modelagem Orientada a Documentos](conceitos/LAB-002-MODELAGEM-MONGODB.md) — embedding × referencing e validators `$jsonSchema`.
+- [LAB-003 — Escalabilidade](conceitos/LAB-003-ESCALABILIDADE.md) — seminário teórico (sharding, réplicas, CAP), sem implementação.
+- [LAB-004 — Caching e Otimização de Leitura](conceitos/LAB-004-CACHING.md) — Cache-Aside com Spring Cache/Redis e testes de integração.
+- [LAB-005 — Object Storage](conceitos/LAB-005-OBJECT-STORAGE.md) — rotas S3 genéricas, avatar, evidências e Postman.
+- [LAB-006 — Concorrência e Baixa Latência](conceitos/LAB-006-CONCORRENCIA.md) — `@Version` em Fatura × lost update em Obra.
+- [Transversal — Arquitetura do CineStream](conceitos/TRANSVERSAL-ARQUITETURA-CINESTREAM.md) — como banco, MongoDB, cache, S3 e locking se conectam.
+- [Glossário Técnico](conceitos/GLOSSARIO_TECNICO.md) — termos usados nos laboratórios.
+- [Guia de Ingestão (RAG/LLM)](conceitos/GUIA_DE_INGESTAO.md) — metadados, mapa de chunks e regras de confiança.
+- [Relatório de Auditoria Documental](conceitos/RELATORIO_DE_AUDITORIA_DOCUMENTAL.md) — cobertura, problemas e pendências.
+
 ## Navegação
 
 Use a busca da aplicação ou consulte os arquivos Markdown diretamente. Toda página conceitual deve indicar suas fontes e registrar lacunas conhecidas.

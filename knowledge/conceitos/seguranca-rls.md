@@ -93,3 +93,8 @@ O repositório documenta e contém os scripts das policies, mas esta consulta n�
 [^rls-catalogo]: Leitura pública de catálogo, com exceção de `status_cobranca`, em `src/supabase/policies/catalogo.sql`.
 [^rls-dispositivo]: Acesso CRUD próprio a dispositivos em `src/supabase/policies/dispositivo.sql`.
 [^rls-visualizacao]: SELECT/INSERT/UPDATE próprios sem DELETE de usuário em `src/supabase/policies/visualizacao.sql`.
+
+# Documento principal do laboratório
+
+- [LAB-001-PROVISIONAMENTO-SEGURANCA-RLS.md](./LAB-001-PROVISIONAMENTO-SEGURANCA-RLS.md)
+

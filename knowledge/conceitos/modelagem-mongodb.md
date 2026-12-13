@@ -77,3 +77,8 @@ O repositório descreve os documentos de exemplo como compatíveis entre si e pr
 [^mongodb-obras-schema]: Regras para arrays de gêneros, equipe e episódios em `validators/obras.validator.json`.
 [^mongodb-visualizacoes-schema]: Regras para visualizações e relações por ObjectId em `validators/visualizacoes.validator.json`.
 [^mongodb-faturas-schema]: Regras para a coleção de faturas e enum de cobrança em `validators/faturas.validator.json`.
+
+# Documento principal do laboratório
+
+- [LAB-002-MODELAGEM-MONGODB.md](./LAB-002-MODELAGEM-MONGODB.md)
+

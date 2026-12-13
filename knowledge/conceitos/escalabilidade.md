@@ -63,3 +63,8 @@ O relatório e a apresentação documentam pesquisa e seminário, não a adoçã
 
 [^relatorio-cinestream]: Fonte principal: relatório dos laboratórios do CineStream.
 [^escalabilidade-apresentacao]: Apresentação vinculada no relatório, visualmente revisada: 15 slides sobre índices, pooling, cache, replicação, filas, particionamento, sharding, CAP e poliglota.
+
+# Documento principal do laboratório
+
+- [LAB-003-ESCALABILIDADE.md](./LAB-003-ESCALABILIDADE.md)
+
