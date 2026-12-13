@@ -77,12 +77,7 @@ O LAB-001 deixou o domínio no PostgreSQL/Supabase com integridade por FKs e RLS
 
 ## 3. Fundamentação Teórica
 
-- **Embedding:** o documento filho vive dentro do pai (ex.: `perfis[]` dentro de `assinantes`). Vantagem: leitura do agregado em 1 documento. Custo: duplicação de fatos que mudam; limite de 16 MB por documento.
-- **Referencing:** apenas o `_id` (ObjectId) do documento relacionado é armazenado; exige leitura adicional (*join* na aplicação ou `$lookup`). A variante **referência estendida** guarda também um atributo-cache (ex.: 
-ome`), aceitando inconsistência temporária em troca de leitura sem join.
-- **Schema validation:** `$jsonSchema` do MongoDB valida escritas com `required`, `enum`, `regex` e faixas. `validationLevel: Moderate` valida só inserts/atualizações de documentos já válidos; `Strict` valida tudo; `validationAction: Error` rejeita (vs `Warn`). O README do lab indica `Error` + `Moderate|Strict`.
-- **Relacional × documental:** FKs garantem integridade declarativa e permitem consultas ad-hoc por qualquer caminho; documentos otimizam um padrão de acesso conhecido e trocam a garantia por convenção de `_id` consistente.
-
+A teoria completa deste tema vive na página de domínio [DB-006 (Embedding, Referencing e Validação) e DB-005](./DB-006-EMBEDDING-REFERENCING-VALIDACAO.md) — incluindo o critério embutir x referenciar, a referência estendida e o $jsonSchema como contrato. Este documento de laboratório registra apenas o recorte aplicado, as evidências e as divergências encontradas nos arquivos do lab. Ver também a seção 14 (Relação com Outros Laboratórios).
 ## 4. Tecnologias Utilizadas
 
 | Tecnologia | Uso |

@@ -80,12 +80,7 @@ O LAB-003 apresentou o cache como um dos primeiros degraus da escala (antes de r
 
 ## 3. Fundamentação Teórica
 
-**Cache-Aside** (*lazy loading*): a aplicação consulta o cache; em caso de *miss*, carrega do banco e **popula** o cache; em caso de *hit*, responde sem tocar o banco. O cache é sempre descartável — a fonte da verdade é o banco. Pontos de atenção:
-
-- **Invalidação:** escritas devem remover/renovar as entradas afetadas, senão o sistema serve dado velho (*stale*). A estratégia adotada aqui é conservadora: `@CacheEvict(allEntries=true)` em criar/atualizar/excluir — simples e correta, ao custo de derrubar a listagem inteira a cada escrita.
-- **TTL:** tempo de vida da entrada; limita a janela de inconsistência mesmo se uma invalidação escapar.
-- **Escopo:** cachear a *listagem* (consulta cara e repetida) é diferente de cachear `GET /{id}`; o lab cacheia só a primeira.
-
+A teoria completa deste tema vive na página de domínio [DB-008 (Cache e Performance)](./DB-008-CACHE-PERFORMANCE.md) — incluindo o fluxo hit/miss, a invalidação total e o papel do TTL. Este documento de laboratório registra apenas o recorte aplicado, as evidências e as divergências encontradas nos arquivos do lab. Ver também a seção 14 (Relação com Outros Laboratórios).
 ## 4. Tecnologias Utilizadas
 
 | Peça | Papel |

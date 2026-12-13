@@ -82,15 +82,7 @@ O projeto nasceu em Banco de Dados I como DDL PostgreSQL (16 tabelas, testado em
 
 ## 3. Fundamentação Teórica
 
-**Row Level Security (RLS)** é um mecanismo do PostgreSQL em que, após `ENABLE ROW LEVEL SECURITY`, nenhuma linha é visível/modificável salvo se uma *policy* permitir. Duas cláusulas definem cada policy:
-
-- `USING (condição)` — filtra **linhas existentes** em SELECT/UPDATE/DELETE;
-- `WITH CHECK (condição)` — valida **linhas resultantes** em INSERT/UPDATE.
-
-A autorização tem duas camadas independentes e **ambas** precisam permitir: (1) *grants* de privilégio sobre tabela/sequência para o papel (`anon`, `authenticated`); (2) policies de linha. Grant amplo + policy restrita é o desenho adotado aqui — o comentário de `grant_authenticateds.sql` reconhece: *"GRANT libera o comando; quem filtra linha a linha são as POLICIES"*.[^lab01-grants-auth] Uma policy sem grant correspondente é inócua (o grant barra antes), e um grant sem policy correspondente é bloqueado pela RLS — ver inconsistência real em §12.
-
-No Supabase, o usuário chega ao PostgreSQL com o papel `anon` (sem login) ou `authenticated` (JWT válido). As policies identificam a pessoa por `auth.jwt() ->> 'email'` e o administrador por `((auth.jwt() -> 'app_metadata') ->> 'role') = 'admin'`. Não existe papel PostgreSQL `admin`: promoção é `UPDATE auth.users SET raw_app_meta_data = ... '{"role":"admin"}'` (`logica_usuarios/colocar_como_admin.sql`).
-
+A teoria completa deste tema vive na página de domínio [DB-010 (Segurança, RBAC e RLS)](./DB-010-SEGURANCA-RLS-RBAC.md) — incluindo a matriz anon/autenticado/admin e o desenho grant amplo + policy fina. Este documento de laboratório registra apenas o recorte aplicado, as evidências e as divergências encontradas nos arquivos do lab. Ver também a seção 14 (Relação com Outros Laboratórios).
 ## 4. Tecnologias Utilizadas
 
 | Tecnologia | Uso no lab |

@@ -78,10 +78,7 @@ Numa API CRUD compartilhada, dois clientes podem ler a mesma fatura, alterar cam
 
 ## 3. Fundamentação Teórica
 
-**Bloqueio otimista:** assume-se que conflitos são raros; nenhuma trava é tomada na leitura. Cada registro carrega uma versão (`@Version`); ao gravar, o UPDATE inclui a versão lida (`WHERE id = ? AND versao = ?`). Se outro processo gravou antes, a versão não bate, nenhuma linha é afetada e o JPA lança exceção de *optimistic locking* — a aplicação deve reler e tentar de novo, ou devolver conflito ao cliente. Contraste com o bloqueio pessimista (`SELECT ... FOR UPDATE`): trava durante toda a transação, seguro mas serializante.
-
-**Lost update:** sem essa checagem, a segunda escrita vence e a primeira some — o teste de `Obra` reproduz exatamente esse cenário.
-
+A teoria completa deste tema vive na página de domínio [DB-012 (Concorrência e Locking)](./DB-012-CONCORRENCIA-CONSISTENCIA-LOCKING.md) — incluindo a definição de lost update e o mecanismo otimista x pessimista. Este documento de laboratório registra apenas o recorte aplicado, as evidências e as divergências encontradas nos arquivos do lab. Ver também a seção 14 (Relação com Outros Laboratórios).
 ## 4. Tecnologias Utilizadas
 
 | Pieça | Papel |

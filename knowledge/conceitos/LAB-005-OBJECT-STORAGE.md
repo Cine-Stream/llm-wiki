@@ -85,10 +85,7 @@ O banco guarda linhas pequenas e relacionais; bytes de imagem/vídeo são grande
 
 ## 3. Fundamentação Teórica
 
-**Object storage × banco de dados:** um *bucket* é um contêiner plano de objetos; cada objeto é identificado por uma chave (string), tem o conteúdo opaco e metadados (content-type, cache-control). Não há "pastas" reais, nem JOINs, nem transações multi-objeto — em troca, escala horizontalmente por desenho (é a infraestrutura sobre a qual o LAB-003 imagina shards). O protocolo S3 tornou-se o padrão de fato: provedores como AWS S3, MinIO, LocalStack e o Object Storage da Neon expõem endpoints compatíveis, permitindo trocar o provedor só mudando endpoint/credenciais.
-
-Decisões típicas do desenho: **chaves** (aleatórias para upload genérico, determinísticas para sobrescrever avatar), **permissões** (bucket privado + URLs montadas pela aplicação vs objetos públicos), **limites** (tamanho máximo na aplicação e no servidor HTTP) e **confinamento** (a API só enxerga o prefixo que ela própria criou).
-
+A teoria completa deste tema vive na página de domínio [DB-011 (Object Storage e S3)](./DB-011-ARMAZENAMENTO-OBJETOS-S3.md) — incluindo bucket plano, chaves determinísticas/aleatórias e a separação metadado x bytes. Este documento de laboratório registra apenas o recorte aplicado, as evidências e as divergências encontradas nos arquivos do lab. Ver também a seção 14 (Relação com Outros Laboratórios).
 ## 4. Tecnologias Utilizadas
 
 | Peça | Papel |

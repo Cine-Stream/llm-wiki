@@ -64,16 +64,7 @@ Nos labs anteriores o CineStream cabia em um único PostgreSQL (LAB-001) ou em d
 
 ## 3. Fundamentação Teórica
 
-Conteúdo atribuído à apresentação (revisão visual dos 15 slides, registrada no conceito; o PDF local não tem camada de texto):
-
-- **Progressão incremental:** otimizar antes de distribuir — índices B-tree (com custo de *write amplification*), *pooling* (PgBouncer e, no ecossistema Java, HikariCP), cache (Aside/Through/Behind), réplicas de leitura, filas (Kafka/SQS).
-- **Escalonamento vertical (*scale-up*):** máquina maior (CPU/RAM/SSD). Simples, com teto físico e de custo.
-- **Escalonamento horizontal (*scale-out*):** mais nós; exige particionar os dados ou replicá-los.
-- **Replicação:** cópias do dataset em vários nós. Síncrona = mais consistência, mais latência de escrita; assíncrona = escritas rápidas, risco de divergência/leitura defasada. *Read replicas* atendem leituras e aliviam o primário.
-- **Sharding:** cada nó guarda uma **fatia** dos dados. Estratégias de partição: *range*, *hash*, *directory-based* e *consistent hashing*; problemas clássicos: *hot shard* (desequilíbrio) e necessidade de *salting* para dispersar chaves quentes.
-- **Teorema CAP:** em partição de rede, um sistema distribuído escolhe consistência (CP) ou disponibilidade (AP). Sistemas de nó único não enfrentam a escolha da mesma forma.
-- **Persistência poliglota:** usar bancos diferentes para padrões de acesso diferentes (relacional × documental × objetos — ponte direta com LAB-002 e LAB-005).
-
+A teoria completa deste tema vive na página de domínio [DB-007 (Escalabilidade) e DB-013 (CAP)](./DB-007-ESCALABILIDADE-REPLICACAO-SHARDING.md) — incluindo a progressão incremental, as estratégias de sharding e o CAP. Este documento de laboratório registra apenas o recorte aplicado, as evidências e as divergências encontradas nos arquivos do lab. Ver também a seção 14 (Relação com Outros Laboratórios).
 ## 4. Tecnologias Utilizadas
 
 Nenhuma tecnologia foi implantada no CineStream neste lab. As ferramentas citadas no seminário (PgBouncer, HikariCP, Kafka, SQS) são **referências teóricas**. No estado atual do projeto, o único elemento dessa lista presente no código é o pool HikariCP padrão do Spring Boot (pool de 5 conexões, `application.properties`) — configuração default da API, não uma entrega do LAB-003.
