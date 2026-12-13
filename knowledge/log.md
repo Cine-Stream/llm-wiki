@@ -48,3 +48,14 @@
 - Atualizado `src/test/wiki.test.ts` ("exactly six concepts" → conjunto atual de 17 páginas com fontes e `type`).
 - Validação executada após `npm install`: `npm run lint` → **Lint OK** (exit 0); `npm test` → **6/6 testes passam** (exit 0).
 - Pendências registradas na auditoria: `.env` real presente também na cópia em `raw/` (recomenda-se mover para fora de `raw/`); cópia agregada `knowledge/raw/MATERIAIS-LABORATORIOS/` segue não rastreada no Git; estado das instâncias externas não verificado.
+
+## Reestruturação por domínios de conhecimento (somente fontes .md, 5 partes commitadas)
+
+- Corpus: 60 arquivos `.md` na pasta pai → 34 únicos por SHA-256 (13 de repositórios ×3 cópias idênticas + 21 da wiki). Nenhum código-fonte foi lido nesta etapa; detalhes de implementação de projeto foram ignorados.
+- Parte 1 (`KB-INVENTARIO-MD`, `KB-TAXONOMIA-MAPA`): inventário deduplicado, redundâncias, lacunas/imprecisões das fontes e taxonomia DB-001…DB-014 — commit `fec0773`.
+- Parte 2 (DB-001 fundamentos/modelagem, DB-002 relacional/PostgreSQL/SQL, DB-003 índices/transações/ACID, DB-005 NoSQL, DB-006 embedding/referencing/validação) — commit `d108cb0`.
+- Parte 3 (DB-007 escalabilidade, DB-008 cache/performance, DB-013 distribuídos/CAP) — commit `e2e020b`.
+- Parte 4 (DB-009 cloud, DB-010 segurança/RBAC/RLS, DB-011 object storage/S3, DB-012 concorrência/locking) — commits `5b422aa` + fix `1038437` (aspas em título YAML iniciado por `@`).
+- Parte 5: DB-014 persistência poliglota/decisão, `KB-GLOSSARIO-CONSOLIDADO`, `FINAL_KNOWLEDGE_AUDIT`; `src/test/wiki.test.ts` atualizado para 34 páginas.
+- Cada página de domínio separa **[Extraído] / [Complementar] / [Interpretação]**; imprecisões das fontes (ex.: cache "ACID/CAP", Mongo "sem esquema/sem joins", CAP simplificado) corrigidas com registro, nunca atribuídas às fontes.
+- Validação final: `npm run lint` → Lint OK (exit 0); `npm test` → 6/6 (exit 0). Páginas LAB/conceitos anteriores preservadas como histórico; definições canônicas vivem nas páginas de domínio.

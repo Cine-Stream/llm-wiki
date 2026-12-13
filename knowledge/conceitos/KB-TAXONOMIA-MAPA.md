@@ -89,6 +89,9 @@ As páginas-mãe são criadas progressivamente (commit por parte); esta tabela u
 - [DB-010 Segurança, RBAC e RLS](./DB-010-SEGURANCA-RLS-RBAC.md)
 - [DB-011 Armazenamento de Objetos e S3](./DB-011-ARMAZENAMENTO-OBJETOS-S3.md)
 - [DB-012 Concorrência e Locking](./DB-012-CONCORRENCIA-CONSISTENCIA-LOCKING.md)
+- [DB-014 Persistência Poliglota e Decisão entre Modelos](./DB-014-PERSISTENCIA-POLIGLOTA-DECISAO.md)
+- [Glossário Consolidado](./KB-GLOSSARIO-CONSOLIDADO.md)
+- [Auditoria Final da Base de Conhecimento](./FINAL_KNOWLEDGE_AUDIT.md)
 
 ## 3. Mapa de relações (leitura)
 

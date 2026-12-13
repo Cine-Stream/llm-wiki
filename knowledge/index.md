@@ -41,6 +41,9 @@ Esta Wiki reúne o conhecimento derivado dos laboratórios de Banco de Dados II 
 - [DB-010 Segurança, RBAC e RLS](conceitos/DB-010-SEGURANCA-RLS-RBAC.md) — autenticação×autorização, grants×policies, USING/WITH CHECK, menor privilégio.
 - [DB-011 Armazenamento de Objetos e S3](conceitos/DB-011-ARMAZENAMENTO-OBJETOS-S3.md) — bloco/arquivo/objeto, bucket/chave, protocolo S3, URLs assinadas.
 - [DB-012 Concorrência e Locking](conceitos/DB-012-CONCORRENCIA-CONSISTENCIA-LOCKING.md) — lost update, otimista×pessimista, CAS, retry idempotente.
+- [DB-014 Persistência Poliglota e Decisão entre Modelos](conceitos/DB-014-PERSISTENCIA-POLIGLOTA-DECISAO.md) — matriz relacional×documental×objetos, consistência sob cópias, dual-write.
+- [Glossário Consolidado](conceitos/KB-GLOSSARIO-CONSOLIDADO.md) — ~45 termos PT/EN com página-mãe de referência.
+- [Auditoria Final da Base](conceitos/FINAL_KNOWLEDGE_AUDIT.md) — cobertura (60→34 `.md`), consolidações, pendências.
 
 ## Navegação
 
