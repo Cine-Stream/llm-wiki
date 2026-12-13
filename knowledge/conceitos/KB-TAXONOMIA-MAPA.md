@@ -75,6 +75,14 @@ sources:
 
 As páginas-mãe são criadas progressivamente (commit por parte); esta tabela usa os códigos estáveis como referência textual até cada página existir como link navegável.
 
+**Páginas já criadas:**
+
+- [DB-001 Fundamentos, Modelagem e Integridade](./DB-001-FUNDAMENTOS-MODELAGEM-INTEGRIDADE.md)
+- [DB-002 Relacional, PostgreSQL e SQL](./DB-002-RELACIONAL-POSTGRESQL-SQL.md)
+- [DB-003 Índices, Transações, ACID e Isolamento](./DB-003-INDICES-TRANSACOES-ACID.md)
+- [DB-005 NoSQL e Modelo Documental](./DB-005-NOSQL-MODELO-DOCUMENTAL.md)
+- [DB-006 Embedding, Referencing e Validação](./DB-006-EMBEDDING-REFERENCING-VALIDACAO.md)
+
 ## 3. Mapa de relações (leitura)
 
 ```mermaid

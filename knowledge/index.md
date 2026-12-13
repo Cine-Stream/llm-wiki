@@ -29,6 +29,11 @@ Esta Wiki reúne o conhecimento derivado dos laboratórios de Banco de Dados II 
 
 - [Inventário de Fontes Markdown](conceitos/KB-INVENTARIO-MD.md) — corpus `.md` deduplicado (60 → 34), redundâncias e lacunas.
 - [Taxonomia e Mapa de Conhecimento](conceitos/KB-TAXONOMIA-MAPA.md) — domínios DB-001…DB-014, pré-requisitos e temas transversais.
+- [DB-001 Fundamentos, Modelagem e Integridade](conceitos/DB-001-FUNDAMENTOS-MODELAGEM-INTEGRIDADE.md) — SGBD, três níveis, PK/FK/CHECK, normalização.
+- [DB-002 Relacional, PostgreSQL e SQL](conceitos/DB-002-RELACIONAL-POSTGRESQL-SQL.md) — DDL/DML/DCL/TCL, joins, views, planner, EXPLAIN.
+- [DB-003 Índices, Transações, ACID e Isolamento](conceitos/DB-003-INDICES-TRANSACOES-ACID.md) — B-tree/write amplification, MVCC/WAL, níveis de isolamento.
+- [DB-005 NoSQL e Modelo Documental](conceitos/DB-005-NOSQL-MODELO-DOCUMENTAL.md) — coleções, documentos, agregado, relacional × documental.
+- [DB-006 Embedding, Referencing e Validação](conceitos/DB-006-EMBEDDING-REFERENCING-VALIDACAO.md) — critério de embutir, referência estendida, `$jsonSchema`.
 
 ## Navegação
 
