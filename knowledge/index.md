@@ -25,6 +25,11 @@ Esta Wiki reúne o conhecimento derivado dos laboratórios de Banco de Dados II 
 - [Guia de Ingestão (RAG/LLM)](conceitos/GUIA_DE_INGESTAO.md) — metadados, mapa de chunks e regras de confiança.
 - [Relatório de Auditoria Documental](conceitos/RELATORIO_DE_AUDITORIA_DOCUMENTAL.md) — cobertura, problemas e pendências.
 
+## Base de conhecimento por domínio (reestruturação)
+
+- [Inventário de Fontes Markdown](conceitos/KB-INVENTARIO-MD.md) — corpus `.md` deduplicado (60 → 34), redundâncias e lacunas.
+- [Taxonomia e Mapa de Conhecimento](conceitos/KB-TAXONOMIA-MAPA.md) — domínios DB-001…DB-014, pré-requisitos e temas transversais.
+
 ## Navegação
 
 Use a busca da aplicação ou consulte os arquivos Markdown diretamente. Toda página conceitual deve indicar suas fontes e registrar lacunas conhecidas.
