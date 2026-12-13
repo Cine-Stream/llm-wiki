@@ -85,6 +85,10 @@ As páginas-mãe são criadas progressivamente (commit por parte); esta tabela u
 - [DB-007 Escalabilidade, Replicação e Sharding](./DB-007-ESCALABILIDADE-REPLICACAO-SHARDING.md)
 - [DB-008 Cache e Performance](./DB-008-CACHE-PERFORMANCE.md)
 - [DB-013 Sistemas Distribuídos, CAP e Consistência Eventual](./DB-013-SISTEMAS-DISTRIBUIDOS-CAP.md)
+- [DB-009 Cloud e Serviços Gerenciados](./DB-009-CLOUD-SERVICOS-GERENCIADOS.md)
+- [DB-010 Segurança, RBAC e RLS](./DB-010-SEGURANCA-RLS-RBAC.md)
+- [DB-011 Armazenamento de Objetos e S3](./DB-011-ARMAZENAMENTO-OBJETOS-S3.md)
+- [DB-012 Concorrência e Locking](./DB-012-CONCORRENCIA-CONSISTENCIA-LOCKING.md)
 
 ## 3. Mapa de relações (leitura)
 
