@@ -34,6 +34,9 @@ Esta Wiki reúne o conhecimento derivado dos laboratórios de Banco de Dados II 
 - [DB-003 Índices, Transações, ACID e Isolamento](conceitos/DB-003-INDICES-TRANSACOES-ACID.md) — B-tree/write amplification, MVCC/WAL, níveis de isolamento.
 - [DB-005 NoSQL e Modelo Documental](conceitos/DB-005-NOSQL-MODELO-DOCUMENTAL.md) — coleções, documentos, agregado, relacional × documental.
 - [DB-006 Embedding, Referencing e Validação](conceitos/DB-006-EMBEDDING-REFERENCING-VALIDACAO.md) — critério de embutir, referência estendida, `$jsonSchema`.
+- [DB-007 Escalabilidade, Replicação e Sharding](conceitos/DB-007-ESCALABILIDADE-REPLICACAO-SHARDING.md) — progressão incremental, réplicas, consistent hashing, hot shard.
+- [DB-008 Cache e Performance](conceitos/DB-008-CACHE-PERFORMANCE.md) — aside/through/behind, hit/miss, TTL, stampede, invalidação.
+- [DB-013 Sistemas Distribuídos e CAP](conceitos/DB-013-SISTEMAS-DISTRIBUIDOS-CAP.md) — partição como premissa, PACELC, quorum/consenso, consistência eventual.
 
 ## Navegação
 

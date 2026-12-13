@@ -82,6 +82,9 @@ As páginas-mãe são criadas progressivamente (commit por parte); esta tabela u
 - [DB-003 Índices, Transações, ACID e Isolamento](./DB-003-INDICES-TRANSACOES-ACID.md)
 - [DB-005 NoSQL e Modelo Documental](./DB-005-NOSQL-MODELO-DOCUMENTAL.md)
 - [DB-006 Embedding, Referencing e Validação](./DB-006-EMBEDDING-REFERENCING-VALIDACAO.md)
+- [DB-007 Escalabilidade, Replicação e Sharding](./DB-007-ESCALABILIDADE-REPLICACAO-SHARDING.md)
+- [DB-008 Cache e Performance](./DB-008-CACHE-PERFORMANCE.md)
+- [DB-013 Sistemas Distribuídos, CAP e Consistência Eventual](./DB-013-SISTEMAS-DISTRIBUIDOS-CAP.md)
 
 ## 3. Mapa de relações (leitura)
 
