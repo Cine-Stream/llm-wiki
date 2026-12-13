@@ -45,7 +45,7 @@ sources:
 - ID: DB-006 | Categoria: 03 — Modelagem Documental
 - Palavras-chave: embedding, referencing, referência estendida, agregado, `$jsonSchema`, desnormalização
 - Conceitos relacionados: DB-001 (Normalização), DB-005 (NoSQL), DB-014 (Decisão entre modelos)
-- Fontes originais: `modelagem-mongodb.md` e README documental
+- Fontes originais: `DB-005-NOSQL-MODELO-DOCUMENTAL.md` e README documental
 
 > **[Extraído]** = nos `.md`. **[Complementar]** = aprofundamento. **[Interpretação]** = conexão construída.
 

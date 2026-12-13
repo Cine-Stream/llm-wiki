@@ -46,7 +46,7 @@ sources:
 - ID: DB-005 | Categoria: 03 — Banco de Dados NoSQL
 - Palavras-chave: NoSQL, documento, coleção, BSON, agregado, schema-flexible, consistência
 - Conceitos relacionados: DB-001 (Fundamentos), DB-006 (Embedding/Referencing), DB-007 (Escalabilidade), DB-014 (Poliglota)
-- Fontes originais: `modelagem-mongodb.md`, README do modelo documental (via KB-INV-001)
+- Fontes originais: `DB-005-NOSQL-MODELO-DOCUMENTAL.md`, README do modelo documental (via KB-INV-001)
 
 > **[Extraído]** = nos `.md`. **[Complementar]** = aprofundamento. **[Interpretação]** = conexão construída.
 

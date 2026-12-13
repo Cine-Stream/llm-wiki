@@ -35,6 +35,8 @@ status: documented
 
 # Transversal — Como os componentes do CineStream se relacionam
 
+> **Status (substituído):** mapa da etapa de laboratórios. A síntese atual por conceito é [DB-014 Persistência Poliglota](./DB-014-PERSISTENCIA-POLIGLOTA-DECISAO.md) e a taxonomia é [KB-TAXONOMIA-MAPA](./KB-TAXONOMIA-MAPA.md). Mantido como registro histórico.
+
 Esta página conecta os seis laboratórios num único mapa. Regra de leitura: **Implementado** = comprovado em código/arquivos; **Documentado** = afirmado no relatório; **Estudado** = conteúdo teórico do seminário. O inventário completo está em [00_INVENTARIO_GERAL](./00_INVENTARIO_GERAL.md).
 
 ## 1. O mapa em uma figura

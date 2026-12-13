@@ -48,7 +48,7 @@ sources:
 - ID: DB-008 | Categoria: 05 — Performance e Otimização
 - Palavras-chave: latência, throughput, cache-aside/read-through/write-through/write-behind, hit/miss, TTL, invalidação, stampede
 - Conceitos relacionados: DB-003 (Índices), DB-007 (Escalabilidade), DB-013 (Distribuídos)
-- Fontes originais: `cache-aside.md`, `escalabilidade.md`
+- Fontes originais: `DB-008-CACHE-PERFORMANCE.md`, `DB-007-ESCALABILIDADE-REPLICACAO-SHARDING.md`
 
 > **[Extraído]** = nos `.md`. **[Complementar]** = aprofundamento. **[Interpretação]** = conexão construída.
 

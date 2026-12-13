@@ -68,8 +68,8 @@ Varredura recursiva da pasta pai (excluindo `node_modules/`, `.git/`, `target/`,
 
 ### 3.2 Wiki (21 `.md`) — conhecimento extraído
 
-- `escalabilidade.md` é a página teórica mais rica: progressão incremental (índices → pooling → cache → réplicas → filas → sharding), estratégias de chave de sharding, hot shard/salting, persistência poliglota, CAP×ACID/BASE.
-- `cache-aside.md`, `object-storage-s3.md`, `seguranca-rls.md`, `modelagem-mongodb.md`, `concorrencia-optimistic-locking.md`: núcleos conceituais corretos, porém finos e entremeados de implementação.
+- `DB-007-ESCALABILIDADE-REPLICACAO-SHARDING.md` é a página teórica mais rica: progressão incremental (índices → pooling → cache → réplicas → filas → sharding), estratégias de chave de sharding, hot shard/salting, persistência poliglota, CAP×ACID/BASE.
+- `DB-008-CACHE-PERFORMANCE.md`, `DB-011-ARMAZENAMENTO-OBJETOS-S3.md`, `DB-010-SEGURANCA-RLS-RBAC.md`, `DB-005-NOSQL-MODELO-DOCUMENTAL.md`, `DB-012-CONCORRENCIA-CONSISTENCIA-LOCKING.md`: núcleos conceituais corretos, porém finos e entremeados de implementação.
 - `TRANSVERSAL-ARQUITETURA-CINESTREAM.md`: comparações úteis (bytes opacos × metadado; ausência de transação conjunta banco+bucket; segurança em camadas).
 - `LAB-001…006`: fundamentação teórica por lab reutilizável (RLS grant×policy; embedding×referencing; cache-aside/TTL; objeto×relacional; otimista×pessimista).
 - Inventário/auditoria/guia anteriores: rastreabilidade e regras de ingestão.
@@ -100,7 +100,7 @@ Código Java/SQL/JSON, endpoints, classes, DTOs, configurações de aplicação,
 
 # Lacunas
 
-Os slides do LAB-003 não são `.md` e ficaram fora desta reestruturação (o conhecimento deles vem via `escalabilidade.md`/`LAB-003`, já em Markdown). Nenhum `.md` de aula/seminário além dos READMEs foi encontrado no corpus.
+Os slides do LAB-003 não são `.md` e ficaram fora desta reestruturação (o conhecimento deles vem via `DB-007-ESCALABILIDADE-REPLICACAO-SHARDING.md`/`LAB-003`, já em Markdown). Nenhum `.md` de aula/seminário além dos READMEs foi encontrado no corpus.
 
 # Relações
 

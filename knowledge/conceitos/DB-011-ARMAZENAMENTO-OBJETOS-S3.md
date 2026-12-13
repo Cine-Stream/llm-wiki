@@ -48,7 +48,7 @@ sources:
 - ID: DB-011 | Categoria: 08 — Armazenamento de Objetos
 - Palavras-chave: object/block/file storage, bucket, chave, metadados, S3, URL assinada, multipart, versionamento, lifecycle
 - Conceitos relacionados: DB-009 (Cloud), DB-010 (Segurança), DB-014 (Poliglota)
-- Fontes originais: `object-storage-s3.md`, `LAB-005`
+- Fontes originais: `DB-011-ARMAZENAMENTO-OBJETOS-S3.md`, `LAB-005`
 
 > **[Extraído]** = nos `.md`. **[Complementar]** = aprofundamento. **[Interpretação]** = conexão construída.
 

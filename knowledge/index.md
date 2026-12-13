@@ -28,11 +28,11 @@ Esta Wiki reúne o conhecimento derivado dos laboratórios de Banco de Dados II 
 - [DB-006 Embedding, Referencing e Validação](conceitos/DB-006-EMBEDDING-REFERENCING-VALIDACAO.md) — critério de embutir, referência estendida, `$jsonSchema`.
 - [DB-007 Escalabilidade, Replicação e Sharding](conceitos/DB-007-ESCALABILIDADE-REPLICACAO-SHARDING.md) — progressão incremental, réplicas, consistent hashing, hot shard.
 - [DB-008 Cache e Performance](conceitos/DB-008-CACHE-PERFORMANCE.md) — aside/through/behind, hit/miss, TTL, stampede, invalidação.
-- [DB-013 Sistemas Distribuídos e CAP](conceitos/DB-013-SISTEMAS-DISTRIBUIDOS-CAP.md) — partição como premissa, PACELC, quorum/consenso, consistência eventual.
 - [DB-009 Cloud e Serviços Gerenciados](conceitos/DB-009-CLOUD-SERVICOS-GERENCIADOS.md) — IaaS/PaaS/SaaS/BaaS, região/Zona, elasticidade, responsabilidade compartilhada.
 - [DB-010 Segurança, RBAC e RLS](conceitos/DB-010-SEGURANCA-RLS-RBAC.md) — autenticação×autorização, grants×policies, USING/WITH CHECK, menor privilégio.
 - [DB-011 Armazenamento de Objetos e S3](conceitos/DB-011-ARMAZENAMENTO-OBJETOS-S3.md) — bloco/arquivo/objeto, bucket/chave, protocolo S3, URLs assinadas.
 - [DB-012 Concorrência e Locking](conceitos/DB-012-CONCORRENCIA-CONSISTENCIA-LOCKING.md) — lost update, otimista×pessimista, CAS, retry idempotente.
+- [DB-013 Sistemas Distribuídos e CAP](conceitos/DB-013-SISTEMAS-DISTRIBUIDOS-CAP.md) — partição como premissa, PACELC, quorum/consenso, consistência eventual.
 - [DB-014 Persistência Poliglota e Decisão entre Modelos](conceitos/DB-014-PERSISTENCIA-POLIGLOTA-DECISAO.md) — matriz relacional×documental×objetos, consistência sob cópias, dual-write.
 - [Glossário Consolidado](conceitos/KB-GLOSSARIO-CONSOLIDADO.md) — ~45 termos PT/EN com página-mãe de referência.
 - [Auditoria Final da Base](conceitos/FINAL_KNOWLEDGE_AUDIT.md) — cobertura (60→34 `.md`), consolidações, pendências.

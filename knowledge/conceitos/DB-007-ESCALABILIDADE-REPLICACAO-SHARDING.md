@@ -47,7 +47,7 @@ sources:
 - ID: DB-007 | Categoria: 04 — Arquitetura e Escalabilidade de Dados
 - Palavras-chave: scale-up/out, réplicas, sharding (range/hash/directory/consistent hashing), hot shard, salting, scatter/gather, pooling, filas
 - Conceitos relacionados: DB-003 (Índices/Transações), DB-008 (Cache), DB-013 (Distribuídos/CAP)
-- Fontes originais: `escalabilidade.md` e `LAB-003-ESCALABILIDADE.md` — a página teórica mais rica do corpus
+- Fontes originais: `DB-007-ESCALABILIDADE-REPLICACAO-SHARDING.md` e `LAB-003-ESCALABILIDADE.md` — a página teórica mais rica do corpus
 
 > **[Extraído]** = nos `.md`. **[Complementar]** = aprofundamento. **[Interpretação]** = conexão construída.
 

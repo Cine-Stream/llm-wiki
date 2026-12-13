@@ -35,10 +35,10 @@ Campos usados nesta wiki (OKF v0.3 + extensão documentada): `type` (**obrigató
 |---|---|---|
 | Inventário e matriz de rastreabilidade | `00_INVENTARIO_GERAL.md` §§1–5 | 1 chunk por linha da matriz |
 | Cada laboratório | `LAB-00X-*.md` §§1–15 | 1 chunk por seção numerada; preservar o cabeçalho com `ID` no texto do chunk |
-| Conceitos preexistentes | `seguranca-rls.md`, `modelagem-mongodb.md`, `escalabilidade.md`, `cache-aside.md`, `object-storage-s3.md`, `concorrencia-optimistic-locking.md` | 1 chunk por heading `#` |
-| Transversal | `TRANSVERSAL-ARQUITETURA-CINESTREAM.md` | Tabelas inteiras (§2, §4, §6) como chunks únicos |
-| Glossário | `GLOSSARIO_TECNICO.md` | 1 chunk por termo |
-| Auditoria | `RELATORIO_DE_AUDITORIA_DOCUMENTAL.md` | 1 chunk por item numerado |
+| Páginas de domínio (canônicas) | `DB-001…DB-014` (ver `KB-TAXONOMIA-MAPA.md`) | 1 chunk por heading `##` |
+| Transversal (DB-014) | `DB-014-PERSISTENCIA-POLIGLOTA-DECISAO.md` | Tabelas inteiras como chunks únicos |
+| Glossário | `KB-GLOSSARIO-CONSOLIDADO.md` | 1 chunk por termo |
+| Auditoria | `FINAL_KNOWLEDGE_AUDIT.md` | 1 chunk por item numerado |
 
 Diagramas Mermaid devem ser **mantidos como texto** no chunk (são a representação da arquitetura declarada) e, quando possível, acompanhados da legenda que distingue implementado de conceito.
 

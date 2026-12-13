@@ -46,7 +46,7 @@ sources:
 - ID: DB-014 | Categoria: 11 — Conceitos Transversais
 - Palavras-chave: persistência poliglota, fonte da verdade, dual-write, padrão de acesso, consistência sob cópias
 - Conceitos relacionados: DB-002 (Relacional), DB-005 (Documental), DB-011 (Objetos), DB-013 (Distribuídos)
-- Fontes originais: `escalabilidade.md`, `TRANSVERSAL-...`, labs de modelagem
+- Fontes originais: `DB-007-ESCALABILIDADE-REPLICACAO-SHARDING.md`, `TRANSVERSAL-...`, labs de modelagem
 
 > **[Extraído]** = nos `.md`. **[Complementar]** = aprofundamento. **[Interpretação]** = síntese construída nesta base — nenhum `.md` de origem contém esta matriz pronta.
 

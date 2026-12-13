@@ -49,7 +49,7 @@ sources:
 - ID: DB-010 | Categoria: 07 — Segurança de Dados
 - Palavras-chave: autenticação×autorização, RBAC, RLS, grant, policy, menor privilégio, default-deny, defesa em profundidade
 - Conceitos relacionados: DB-002 (PostgreSQL/DCL), DB-009 (Cloud/BaaS), DB-011 (Permissões de objeto)
-- Fontes originais: `seguranca-rls.md`, `LAB-001` (matriz de papéis bem especificada por tabela)
+- Fontes originais: `DB-010-SEGURANCA-RLS-RBAC.md`, `LAB-001` (matriz de papéis bem especificada por tabela)
 
 > **[Extraído]** = nos `.md`. **[Complementar]** = aprofundamento. **[Interpretação]** = conexão construída.
 

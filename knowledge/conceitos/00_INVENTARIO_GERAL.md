@@ -39,6 +39,8 @@ status: documented
 
 # Inventário Geral
 
+> **Status (substituído):** inventário da etapa de laboratórios. A referência atual de fontes é [KB-INVENTARIO-MD](./KB-INVENTARIO-MD.md) e a taxonomia é [KB-TAXONOMIA-MAPA](./KB-TAXONOMIA-MAPA.md). Mantido como registro histórico.
+
 Este documento registra o que foi efetivamente encontrado nas fontes, antes de qualquer síntese. Ele é a referência de rastreabilidade da wiki: toda afirmação nas páginas de laboratório deve poder ser reconduzida a um arquivo abaixo. Nenhum valor de credencial é reproduzido — apenas nomes de variáveis e de arquivos.
 
 ## 1. Fontes analisadas

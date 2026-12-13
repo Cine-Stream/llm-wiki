@@ -46,7 +46,7 @@ sources:
 - ID: DB-012 | Categoria: 09 — Concorrência e Consistência
 - Palavras-chave: concorrência×paralelismo, race condition, lost update, optimistic/pessimistic locking, CAS, deadlock, retry, idempotência
 - Conceitos relacionados: DB-003 (Isolamento/MVCC), DB-013 (Consistência distribuída)
-- Fontes originais: `concorrencia-optimistic-locking.md`, `LAB-006`
+- Fontes originais: `DB-012-CONCORRENCIA-CONSISTENCIA-LOCKING.md`, `LAB-006`
 
 > **[Extraído]** = nos `.md`. **[Complementar]** = aprofundamento. **[Interpretação]** = conexão construída.
 

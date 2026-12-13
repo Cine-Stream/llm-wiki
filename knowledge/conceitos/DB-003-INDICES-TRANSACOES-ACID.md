@@ -50,7 +50,7 @@ sources:
 - ID: DB-003 | Categoria: 02 — Índices, Transações e Otimização
 - Palavras-chave: B-tree, seletividade, write amplification, ACID, MVCC, WAL, níveis de isolamento, deadlock
 - Conceitos relacionados: DB-001, DB-002, DB-007 (Escalabilidade), DB-012 (Concorrência)
-- Fontes originais: `escalabilidade.md` (índices) — o restante é complementar, marcado abaixo
+- Fontes originais: `DB-007-ESCALABILIDADE-REPLICACAO-SHARDING.md` (índices) — o restante é complementar, marcado abaixo
 
 > **[Extraído]** = nos `.md`. **[Complementar]** = aprofundamento. **[Interpretação]** = conexão construída.
 

@@ -48,7 +48,7 @@ sources:
 - ID: DB-013 | Categoria: 10 — Sistemas Distribuídos
 - Palavras-chave: CAP/PACELC, partição, quorum, consenso, failover, consistência eventual, relógios
 - Conceitos relacionados: DB-003 (Transações), DB-007 (Escalabilidade), DB-008 (Cache), DB-012 (Concorrência)
-- Fontes originais: `escalabilidade.md` (menção) — página majoritariamente **complementar**
+- Fontes originais: `DB-007-ESCALABILIDADE-REPLICACAO-SHARDING.md` (menção) — página majoritariamente **complementar**
 
 > **[Extraído]** = nos `.md`. **[Complementar]** = aprofundamento. **[Interpretação]** = conexão construída.
 

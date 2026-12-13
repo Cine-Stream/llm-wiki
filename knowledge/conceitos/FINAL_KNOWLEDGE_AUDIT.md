@@ -92,7 +92,7 @@ Cache "ACID/CAP"; Mongo "sem esquema"/"sem joins"; CAP simplificado; ACID×BASE 
 
 ## 7. Pendências e problemas
 
-- **Slides LAB-003**: não são `.md` — conhecimento via `escalabilidade.md` (revisão visual anterior); OCR é pendência fora do escopo.
+- **Slides LAB-003**: não são `.md` — conhecimento via `DB-007-ESCALABILIDADE-REPLICACAO-SHARDING.md` (revisão visual anterior); OCR é pendência fora do escopo.
 - **Páginas LAB-00x e conceitos originais** contêm detalhes de implementação (etapa anterior): preservados como registro, sinalizados pela taxonomia como não-canônicos.
 - **`raw/` não rastreado** e `.env` duplicado: pendências herdadas, fora do escopo `.md` desta etapa (auditoria anterior, commit `02dc296`).
 - **Teste de contagem**: atualizado nesta parte para o novo total de páginas.

@@ -49,7 +49,7 @@ sources:
 - ID: DB-002 | Categoria: 02 — Banco de Dados Relacionais
 - Palavras-chave: PostgreSQL, SQL, DDL/DML/DCL/TCL, JOIN, subconsulta, view, planner, EXPLAIN
 - Conceitos relacionados: DB-001 (Fundamentos), DB-003 (Índices/Transações), DB-010 (Segurança/RLS)
-- Fontes originais: READMEs relacionais e `seguranca-rls.md`
+- Fontes originais: READMEs relacionais e `DB-010-SEGURANCA-RLS-RBAC.md`
 
 > **[Extraído]** = nos `.md` de origem. **[Complementar]** = aprofundamento desta base. **[Interpretação]** = conexão construída.
 

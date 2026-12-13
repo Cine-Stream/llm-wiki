@@ -23,6 +23,8 @@ status: documented
 
 # Relatório de Auditoria Documental
 
+> **Status (substituído):** auditoria da etapa de laboratórios. A auditoria atual é [FINAL_KNOWLEDGE_AUDIT](./FINAL_KNOWLEDGE_AUDIT.md). Mantido como registro histórico.
+
 Auditoria realizada sobre a pasta pai `CINESTREMTEMP/` (5 diretórios de material + esta wiki), com leitura integral dos arquivos relevantes e conferência por SHA-256 das cópias. Nenhum repositório de origem foi alterado; nenhum segredo foi lido ou reproduzido.
 
 ## 1. Arquivos analisados (contagem)
@@ -41,12 +43,12 @@ Auditoria realizada sobre a pasta pai `CINESTREMTEMP/` (5 diretórios de materia
 
 | Lab | Documento principal | Conceito preexistente | Estado |
 |---|---|---|---|
-| LAB-001 RLS | `LAB-001-PROVISIONAMENTO-SEGURANCA-RLS.md` | `seguranca-rls.md` | Scripts implementados; execução não comprovada |
-| LAB-002 MongoDB | `LAB-002-MODELAGEM-MONGODB.md` | `modelagem-mongodb.md` | Modelagem implementada; sem instância |
-| LAB-003 Escalabilidade | `LAB-003-ESCALABILIDADE.md` | `escalabilidade.md` | **Estudado** (seminário) |
-| LAB-004 Caching | `LAB-004-CACHING.md` | `cache-aside.md` | Implementado + testes |
-| LAB-005 S3 | `LAB-005-OBJECT-STORAGE.md` | `object-storage-s3.md` | Implementado + testes/evidências |
-| LAB-006 Concorrência | `LAB-006-CONCORRENCIA.md` | `concorrencia-optimistic-locking.md` | Implementado em `Fatura` |
+| LAB-001 RLS | `LAB-001-PROVISIONAMENTO-SEGURANCA-RLS.md` | `DB-010-SEGURANCA-RLS-RBAC.md` | Scripts implementados; execução não comprovada |
+| LAB-002 MongoDB | `LAB-002-MODELAGEM-MONGODB.md` | `DB-005-NOSQL-MODELO-DOCUMENTAL.md` | Modelagem implementada; sem instância |
+| LAB-003 Escalabilidade | `LAB-003-ESCALABILIDADE.md` | `DB-007-ESCALABILIDADE-REPLICACAO-SHARDING.md` | **Estudado** (seminário) |
+| LAB-004 Caching | `LAB-004-CACHING.md` | `DB-008-CACHE-PERFORMANCE.md` | Implementado + testes |
+| LAB-005 S3 | `LAB-005-OBJECT-STORAGE.md` | `DB-011-ARMAZENAMENTO-OBJETOS-S3.md` | Implementado + testes/evidências |
+| LAB-006 Concorrência | `LAB-006-CONCORRENCIA.md` | `DB-012-CONCORRENCIA-CONSISTENCIA-LOCKING.md` | Implementado em `Fatura` |
 
 Plus: inventário, transversal, glossário, guia de ingestão e este relatório.
 
