@@ -17,6 +17,11 @@ sources:
   - id: inventario
     resource: raw/MATERIAIS-LABORATORIOS/supabase/src/supabase/ativacao_rls.sql
     title: Âncora local de evidência do LAB-001
+domain: Knowledge Base
+level: intermediate
+source_type:
+  - original-markdown
+  - complementary-knowledge
 language: pt-BR
 status: documented
 ---
@@ -89,7 +94,9 @@ Consolidado no [Inventário (§5)](./00_INVENTARIO_GERAL.md): RLS 3×16 tabelas;
 
 ## 8. Conformidade com o lint (inspeção prévia)
 
-Antes desta auditoria, `node_modules/` estava ausente (lint/testes não executáveis). Verificação final por execução registrada no `log.md` da wiki após `npm install`. Por inspeção de `src/lint.ts`: todas as páginas novas têm `type`, `sources[].resource` locais existentes, `# Lacunas`, listagem no índice e inbound de outra página conceitual. (Ver §9.)
+Antes desta auditoria, 
+ode_modules/` estava ausente (lint/testes não executáveis). Verificação final por execução registrada no `log.md` da wiki após 
+pm install`. Por inspeção de `src/lint.ts`: todas as páginas novas têm `type`, `sources[].resource` locais existentes, `# Lacunas`, listagem no índice e inbound de outra página conceitual. (Ver §9.)
 
 ## 9. Melhorias recomendadas
 
@@ -102,7 +109,10 @@ Antes desta auditoria, `node_modules/` estava ausente (lint/testes não executá
 
 ## 10. Pendências para a próxima revisão
 
-- Reexecutar `npm run lint` e `npm test` após `npm install` e registrar o resultado em `knowledge/log.md`.
+- Reexecutar 
+pm run lint` e 
+pm test` após 
+pm install` e registrar o resultado em `knowledge/log.md`.
 - Confirmar (se houver acesso autorizado) o estado das instâncias Supabase/Mongo e o provedor S3 real — fora do escopo desta auditoria de arquivos.
 - Extrair texto dos slides do LAB-003 por OCR, se necessário, para sair da revisão visual.
 

@@ -30,6 +30,11 @@ sources:
   - id: lab03-slides
     resource: raw/MATERIAIS-LABORATORIOS/slides/Architecting_Scalable_Databases_PDF.pdf
     title: "Architecting Scalable Databases (15 slides, imagens)"
+domain: Database
+level: intermediate
+source_type:
+  - original-markdown
+  - complementary-knowledge
 language: pt-BR
 status: studied-only
 ---

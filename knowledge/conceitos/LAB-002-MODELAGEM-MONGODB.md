@@ -43,6 +43,11 @@ sources:
   - id: lab02-data-assinantes
     resource: raw/MATERIAIS-LABORATORIOS/mongo-db/data/assinantes.json
     title: Documento-exemplo de assinante
+domain: Database
+level: intermediate
+source_type:
+  - original-markdown
+  - complementary-knowledge
 language: pt-BR
 status: documented
 ---
@@ -73,7 +78,8 @@ O LAB-001 deixou o domínio no PostgreSQL/Supabase com integridade por FKs e RLS
 ## 3. Fundamentação Teórica
 
 - **Embedding:** o documento filho vive dentro do pai (ex.: `perfis[]` dentro de `assinantes`). Vantagem: leitura do agregado em 1 documento. Custo: duplicação de fatos que mudam; limite de 16 MB por documento.
-- **Referencing:** apenas o `_id` (ObjectId) do documento relacionado é armazenado; exige leitura adicional (*join* na aplicação ou `$lookup`). A variante **referência estendida** guarda também um atributo-cache (ex.: `nome`), aceitando inconsistência temporária em troca de leitura sem join.
+- **Referencing:** apenas o `_id` (ObjectId) do documento relacionado é armazenado; exige leitura adicional (*join* na aplicação ou `$lookup`). A variante **referência estendida** guarda também um atributo-cache (ex.: 
+ome`), aceitando inconsistência temporária em troca de leitura sem join.
 - **Schema validation:** `$jsonSchema` do MongoDB valida escritas com `required`, `enum`, `regex` e faixas. `validationLevel: Moderate` valida só inserts/atualizações de documentos já válidos; `Strict` valida tudo; `validationAction: Error` rejeita (vs `Warn`). O README do lab indica `Error` + `Moderate|Strict`.
 - **Relacional × documental:** FKs garantem integridade declarativa e permitem consultas ad-hoc por qualquer caminho; documentos otimizam um padrão de acesso conhecido e trocam a garantia por convenção de `_id` consistente.
 
@@ -123,12 +129,15 @@ Contagem executada sobre os arquivos: cada `data/*.json` contém **1 documento**
 
 | Coleção | Embutido | Referenciado / denormalizado |
 |---|---|---|
-| `assinantes` | `perfis[]` (classificação enum + `avatar_url`), `dispositivos[]` (`_id` próprio, MAC regex), `historico_assinatura[]` com snapshot `nome_plano_contratado` | — |
+| `assinantes` | `perfis[]` (classificação enum + `avatar_url`), `dispositivos[]` (`_id` próprio, MAC regex), `historico_assinatura[]` com snapshot 
+ome_plano_contratado` | — |
 | `planos` | — | `qualidade_resolucao` vira **enum** `SD\|FULL-HD\|4K` (era FK) |
-| `obras` | `episodios[]` (`numero_temporada/capitulo`, título, duração) | `generos[]` e `elenco_equipe[]` = **referências estendidas** (`id`+nome[+função enum `ATOR\|DIRETOR`]) |
+| `obras` | `episodios[]` (
+umero_temporada/capitulo`, título, duração) | `generos[]` e `elenco_equipe[]` = **referências estendidas** (`id`+nome[+função enum `ATOR\|DIRETOR`]) |
 | `generos`, `profissionais` | coleções próprias simples | — |
 | `faturas` | — | `status_cobranca` vira **enum** `PENDENTE\|PAGA\|ATRASADA\|ESTORNADA`; `id_assinante` ObjectId |
-| `visualizacoes` | — (coleção própria: alto volume de logs) | `id_assinante`, `id_obra` (obrigatórios); `id_dispositivo` nullable; `numero_sequencial_perfil` |
+| `visualizacoes` | — (coleção própria: alto volume de logs) | `id_assinante`, `id_obra` (obrigatórios); `id_dispositivo` nullable; 
+umero_sequencial_perfil` |
 
 **Validators** (`$jsonSchema`): `required` por coleção; regex de CPF (`^\d{3}\.\d{3}\.\d{3}-\d{2}$`) e de MAC em `assinantes`; enums de classificação/qualidade/status/função; faixas (`max_telas ≥ 1`, `porcentagem_assistida` 0–100); tipos `objectId`/`date`/`decimal` nos campos econômicos e temporais.[^lab02-val-assinantes][^lab02-val-obras][^lab02-val-faturas][^lab02-val-visualizacoes] **Não há** nenhum `createIndex` versionado: índices além do `_id` não foram definidos.
 
@@ -175,7 +184,9 @@ MongoDB Compass (alvo declarado no README): criar o banco `streamflix`, criar ca
 ## 12. Problemas e Limitações
 
 - Integridade referencial apenas por convenção de `_id`: apagar um `genero` não impede referências pendentes em `obras.generos[]`.
-- Referências estendidas duplicam `nome`/`nome_artistico`: renomear o documento-mestre não atualiza as cópias automaticamente.
+- Referências estendidas duplicam 
+ome`/
+ome_artistico`: renomear o documento-mestre não atualiza as cópias automaticamente.
 - Sem índices definidos, consultas por campos não-`_id` dependeriam de *collection scan* — o trade-off não é discutido nos arquivos.
 - Apenas 1 documento por coleção: nada é comprovado sobre volume, crescimento de arrays embutidos (ex.: histórico de assinatura) ou o limite de 16 MB.
 

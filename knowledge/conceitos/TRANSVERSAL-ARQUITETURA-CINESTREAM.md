@@ -29,6 +29,11 @@ sources:
   - id: inventario
     resource: raw/MATERIAIS-LABORATORIOS/supabase/src/supabase/ativacao_rls.sql
     title: Ativação de RLS (âncora de rastreabilidade do LAB-001)
+domain: Database
+level: intermediate
+source_type:
+  - original-markdown
+  - complementary-knowledge
 language: pt-BR
 status: documented
 ---
@@ -93,7 +98,8 @@ O bucket guarda **bytes opacos** endereçados por chave; o banco guarda **metada
 | RLS/grants no PostgreSQL | LAB-001 | Implementado como scripts; **a API não passa por ele** (conecta como papel único) |
 | Autenticação/autorização na API | — | **Inexistente**: sem Spring Security, todos os CRUDs/uploads/Swagger abertos |
 | Bean Validation | API | Presente nos controllers; constraints de campo concentradas em `Assinante` |
-| Headers em download | LAB-005 | `nosniff` + CSP `sandbox`; inline só para tipos permitidos |
+| Headers em download | LAB-005 | 
+osniff` + CSP `sandbox`; inline só para tipos permitidos |
 | Segredos | todos | `.env` local não versionado; credenciais S3 opcionais no código |
 
 Resumo: a camada mais sofisticada (RLS) protege o acesso direto ao banco; o caminho efetivo da aplicação (API pública) não tem a mesma proteção. Isso é uma constatação dos arquivos, não um julgamento sobre o escopo acadêmico.

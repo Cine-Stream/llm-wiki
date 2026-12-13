@@ -48,6 +48,11 @@ sources:
   - id: lab01-docs
     resource: raw/MATERIAIS-LABORATORIOS/supabase/src/docs/politicas/README.md
     title: Matriz de acesso documentada
+domain: Database
+level: intermediate
+source_type:
+  - original-markdown
+  - complementary-knowledge
 language: pt-BR
 status: documented
 ---

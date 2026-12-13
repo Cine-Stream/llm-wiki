@@ -46,6 +46,11 @@ sources:
   - id: lab04-cache-config
     resource: raw/MATERIAIS-LABORATORIOS/api/src/main/java/com/example/cinestream/common/CacheConfig.java
     title: CacheConfig (classe vazia, @EnableCaching duplicado)
+domain: Database
+level: intermediate
+source_type:
+  - original-markdown
+  - complementary-knowledge
 language: pt-BR
 status: documented
 ---

@@ -44,6 +44,11 @@ sources:
   - id: lab06-avatar
     resource: raw/MATERIAIS-LABORATORIOS/api/src/main/java/com/example/cinestream/perfil/PerfilAvatarService.java
     title: Caso relacionado de consistência banco × objeto (LAB-005)
+domain: Database
+level: intermediate
+source_type:
+  - original-markdown
+  - complementary-knowledge
 language: pt-BR
 status: documented
 ---

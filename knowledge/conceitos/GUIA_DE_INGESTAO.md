@@ -15,6 +15,11 @@ sources:
   - id: inventario-local
     resource: raw/MATERIAIS-LABORATORIOS/api/README.md
     title: README da API (contratos verificáveis)
+domain: Knowledge Base
+level: intermediate
+source_type:
+  - original-markdown
+  - complementary-knowledge
 language: pt-BR
 status: documented
 ---
@@ -59,7 +64,8 @@ Divergências conhecidas (RLS 3×16 tabelas; locking em "planos" × só Fatura; 
 
 ## 6. Validação antes de ingerir
 
-Executar `npm install && npm run lint && npm test` na raiz da wiki. O lint verifica frontmatter/`type`/`sources`, existência de recursos locais, links internos `.md`, presença da seção `# Lacunas`, listagem em `knowledge/index.md` e páginas órfãs. Exit code 1 apenas para erros (warnings não reprovam).
+Executar 
+pm install && npm run lint && npm test` na raiz da wiki. O lint verifica frontmatter/`type`/`sources`, existência de recursos locais, links internos `.md`, presença da seção `# Lacunas`, listagem em `knowledge/index.md` e páginas órfãs. Exit code 1 apenas para erros (warnings não reprovam).
 
 # Lacunas
 

@@ -33,6 +33,11 @@ sources:
   - id: banco-inicio-readme
     resource: raw/MATERIAIS-LABORATORIOS/banco_inicio/README.md
     title: README do modelo relacional inicial (Banco de Dados I)
+domain: Knowledge Base
+level: intermediate
+source_type:
+  - original-markdown
+  - complementary-knowledge
 language: pt-BR
 status: documented
 ---

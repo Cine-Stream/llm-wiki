@@ -51,6 +51,11 @@ sources:
   - id: lab05-postman
     resource: raw/MATERIAIS-LABORATORIOS/api/postman/cinestream-s3.postman_collection.json
     title: Coleção Postman das rotas /arquivos (5 requests)
+domain: Cloud Computing
+level: intermediate
+source_type:
+  - original-markdown
+  - complementary-knowledge
 language: pt-BR
 status: documented
 ---
